@@ -7,10 +7,11 @@
 Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuelvan problemas reales, publicados en GitHub y en línea, para buscar trabajo en 3 a 5 meses (marzo–mayo 2027).
 
 ## Dónde estoy
-- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 4 de 8 pasos del mapa hechos (ver abajo)
+- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 5 de 8 pasos del mapa hechos (ver abajo)
 - **Hecho:** Proyecto 0 terminado. Portafolio en `C:\Users\guill\proyectos\portafolio` y en GitHub: https://github.com/guilleocampo/portafolio. Propósito definido: **portafolio** (no blog) para clientes pyme y reclutadores.
-- **⚠️ Pendiente:** hay **2 commits sin subir** (`be12667` y `f47274e`). Hacer `git push` **desde casa**: la red del trabajo tiene un firewall que bloquea GitHub.
-- **Próximo paso:** Sesión 6 → paso 2 del mapa: corregir el texto (errores de tipeo + pasar todo a **voseo**, como el título). Después: README desde VS Code y publicar en GitHub Pages.
+- **Todo subido a GitHub** (último commit `837929a`). Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
+- **Próximo paso:** Sesión 6 → README desde VS Code y **publicar en GitHub Pages** (tener el link en línea). Después: paso 6 (responsive) y paso 4 (formulario que envíe de verdad).
+- **Borrador de contenido:** `portafolio/contenido-borrador.md` (archivos del proyecto).
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
 
 ## Nivel por área
@@ -34,7 +35,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | # | Proyecto | Estado | Repo | Link publicado |
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
-| 1 | Portafolio personal | 🔄 En curso · 4 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | — (GitHub Pages pendiente) |
+| 1 | Portafolio personal | 🔄 En curso · 5 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | — (GitHub Pages pendiente) |
 | 2 | Cotizador de presupuestos | ⬜ | — | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
@@ -99,13 +100,35 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Git:** `--amend` para corregir el mensaje de un commit no pusheado ("Cambios en sobre mí" → "Reemplaza la sección Inicio"). `git log --oneline`.
 - **Bien hecho:** decir "no estoy entendiendo" en vez de adivinar; investigar los errores con pruebas; elegir con criterio y explicar por qué; querer seguir y terminar el paso.
 - **Para mejorar:** mensajes de commit con verbo (el último fue "Reemplazos…"). Releer lo que pega antes de enviar (dijo "saco mi nombre" y seguía en el código). Contar las preguntas: la traducción del cartel de Chrome quedó sin responder. Escribe sin ñ por cambiar el idioma del teclado: se sugirió `Windows + Espacio` o el teclado "EE. UU. Internacional" (`AltGr + N` = ñ).
-- **Detalle pendiente:** el `h2` tiene un espacio y un punto al final ("tiempo .") → los títulos van sin punto.
+- **Detalle pendiente:** el `h2` tiene un espacio y un punto al final ("tiempo .") → los títulos van sin punto. *(Corregido en la continuación.)*
+
+### Sesión 5 (continuación) · 2026-12-14 · Reescribir el contenido (≈2 h más, hasta las 14:05, se terminó la batería)
+- **Paso 2 del mapa:** con una tabla de "buscá esto → reemplazalo por" (atajo `Ctrl + F`) corrigió los errores de tipeo y pasó el formulario a voseo. Commit `b776b97` "Corregir errores de tipeo y voseo" (casi: tiene que ser "Corrige").
+- **Decisión:** reescribir todo el contenido en tono profesional. Regla: el contenido sale de él y el profe lo ordena; solo palabras técnicas que pueda defender en una entrevista.
+- **Honestidad del portafolio:** System IARG todavía sin clientes reales; el sistema de turnos por WhatsApp con n8n para un spa infantil fue un **prototipo**; en la tienda online hace el **frontend** y está **en desarrollo**; se recibió de Técnico en Diseño y Desarrollo de Software (UNaF, 2024); garantía = **30 días de soporte sin costo ante fallas**.
+- **Estructura nueva:** Inicio → Sobre mí → **Servicios** (nueva) → Proyectos → Contacto. Eligió poner Sobre mí antes de Servicios con una razón ("primero me presento"). Agregó el link `#servicios` al menú (coincide con el `id`).
+- **Reutilizó el patrón** `ul > li > h3 + p` de Proyectos para armar Servicios. 👏
+- **Concepto nuevo:** HTML ignora los Enter y los espacios de más; lo único que separa bloques son las etiquetas. Lo aplicó separando etiqueta y descripción en dos `<p>`.
+- **Para mejorar:** dijo que cambió cosas que en el código pegado seguían igual → guardar (`Ctrl + S`) y releer antes de pegar. Espacios antes de los puntos (`contacte .`, `</strong> .`). Probar `Shift + Alt + F`.
+- **Quedó pendiente para la sesión 6:**
+  - Sobre mí: agregar "Soy" al principio; cortar "con herramientas de automatización" (repite la palabra).
+  - Proyectos: sacar el "·" del principio de las descripciones; el "Mi" quedó en "HTML y CSS Mi"; en la tienda separar "Me encargo del frontend" de "Catálogo de productos…".
+  - Espacios sobrantes: antes de `</h3>`, en `Servicios  </a>`, antes de los puntos y al inicio del `strong`.
+  - Contacto: revisar que el texto siga el mismo tono (voseo, CTA "pedí tu cotización").
+
+### Sesión 5 (cierre desde casa) · 2026-12-14 · 20:14 a 20:40
+- **Push desde casa:** funcionó → confirmó la hipótesis del firewall del trabajo (cambiar una sola cosa y ver si el resultado cambia). Leyó `c784786..ae54605 main -> main`.
+- **Pulido final:** con una lista por número de línea corrigió todo: "Soy", cortó "con herramientas", espacios antes de puntos, quitó los "·", separó "Me encargo del frontend." de la descripción, sacó el "Mi" sobrante. Usó `Shift + Alt + F` y quedó todo con buena sangría.
+- **Descubrió solo:** faltaba el link de Servicios en el footer, y cambió el botón a **"Solicitar cotización"** (coincide con su CTA).
+- **Commit:** *"Corrige errores de tipeo, sangría"* → primer commit del día que cumple la regla completa. Ahora usa la terminal integrada de VS Code.
+- **Explicó con sus palabras:** el link del footer sabe a dónde ir por la relación entre el `href="#servicios"` y el `id="servicios"` de la sección. Correcto. Precisión: el `#` significa "buscá este `id` dentro de esta misma página".
+- **Pendientes mínimos:** espacios en `Prototipo `, `comercio. `, dentro del `h1`, al inicio del `strong` y de algunos `<p>`. Menú "Sobre Mí" vs. footer "Sobre mí": elegir uno.
 
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
 | 1 | Propósito: portafolio para clientes pyme y reclutadores. Header y sección Inicio reescritos. | ✅ |
-| 2 | Texto: errores de tipeo (`<title>` "Portafolios", "Sobre mi" del footer, "aqui", "contacto") y pasar **todo a voseo** (formulario: deseas, puedes, Escribe) | 🔄 |
+| 2 | Texto: tipeo, voseo y reescritura profesional (Servicios nueva, Sobre mí, Proyectos, botón "Solicitar cotización") | ✅ |
 | 3 | Nombres claros (`textarea` → `texto-idea`) | ✅ |
 | 4 | Formulario que envíe de verdad (hoy `action="#"` no manda nada) | ⬜ |
 | 5 | CSS sin repetir (regla `h1…h6` borrada por herencia) | ✅ |
@@ -164,6 +187,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | certificate | sertífiket | certificado: el "DNI" de un sitio web | *NET::ERR_CERT_AUTHORITY_INVALID* |
 | ahead of | ajéd of | adelante de (tenés commits que GitHub todavía no tiene) | *Your branch is ahead of 'origin/main' by 2 commits* |
 | debugging | dibáguing | depurar: buscar y arreglar errores | *I spent the morning debugging* |
+| frontend / backend | frónt-end / bák-end | la parte que ve el usuario / la parte del servidor y los datos | *I'm in charge of the frontend* |
+| whitespace | uáit-spéis | espacios en blanco (HTML junta varios en uno) | *HTML collapses whitespace* |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -175,6 +200,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | Tab (en la terminal) | Autocompleta nombres de carpetas y archivos, y pone comillas si hay espacios |
 | Flecha ↑ (en la terminal) | Recupera el comando anterior para editarlo |
 | Ctrl + G | Ir a una línea (escribís el número y Enter) |
+| Ctrl + F | Buscar un texto en el archivo |
+| Shift + Alt + F | Formatear documento (acomoda la sangría sola) |
 | Pasar el mouse por la pestaña | Muestra la ruta completa del archivo abierto |
 | Windows + Espacio (Windows) | Cambia el idioma del teclado rápido |
 
@@ -217,4 +244,5 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-13 | Reemplazar `progreso.md` en `aprendizaje` por esta versión y subirla sola: `git status`, `add`, `commit` con un mensaje que empiece con verbo, y `push`. Ver en GitHub que hay 2 commits. | ✅ |
 | 2026-12-13 | En el portafolio: encontrá y corregí los errores de tipeo (paso 2 del mapa). Pista: hay al menos 8. Se suben a GitHub en la sesión 4, cuando armemos el repo `portafolio`. | ⬜ |
 | 2026-12-14 (s4) | En `proyectos\portafolio`: corregí los errores de tipeo del portafolio (sigue pendiente el de la sesión 3) y subilos a GitHub con `status`, `add` por nombre, un `commit` que complete "Este commit…" y `push` (sin `-u origin main`: ya quedó agendado). | ⬜ |
-| 2026-12-14 (s5) | Desde casa: `git push` de los 2 commits y verificá en GitHub que aparecen 3. Extra: pasá el formulario a voseo ("deseas" → "querés"…) y sacale el " ." al `h2`. | ⬜ |
+| 2026-12-14 (s5) | Desde casa: `git push` de los commits y verificá en GitHub. Extra: pasá el formulario a voseo y sacale el " ." al `h2`. | ✅ |
+| 2026-12-14 (s5, cierre) | Arreglá los espacios sobrantes y unificá "Sobre Mí"/"Sobre mí". Investigá qué es **GitHub Pages** (en inglés: *"GitHub Pages documentation"*) y traé una pregunta para la sesión 6. | ⬜ |
