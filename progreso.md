@@ -7,9 +7,10 @@
 Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuelvan problemas reales, publicados en GitHub y en línea, para buscar trabajo en 3 a 5 meses (marzo–mayo 2027).
 
 ## Dónde estoy
-- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · Paso 3 de 8 del mapa de mejoras (ver abajo)
-- **Hecho:** Proyecto 0 terminado. Git configurado. Repo `aprendizaje` creado desde la terminal y publicado en GitHub: https://github.com/guilleocampo/aprendizaje
-- **Próximo paso:** Sesión 4 → armar la carpeta y el repo `portafolio` en GitHub (para que el código viva en Git y no solo en la PC) y atacar el punto 1 del mapa: el propósito de la página (¿blog o portafolio? ¿qué tiene que saber en 10 segundos alguien que contrata?).
+- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 3 de 8 pasos del mapa hechos (ver abajo)
+- **Hecho:** Proyecto 0 terminado. Portafolio movido a `C:\Users\guill\proyectos\portafolio` y subido a GitHub: https://github.com/guilleocampo/portafolio
+- **Próximo paso:** Sesión 5 → punto 1 del mapa: el propósito de la página (¿blog o portafolio? ¿qué tiene que saber en 10 segundos alguien que contrata?). Después: README desde VS Code y publicar en GitHub Pages.
+- **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
 
 ## Nivel por área
 Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
@@ -19,9 +20,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Falta: nombres descriptivos, formulario que envíe de verdad. |
 | CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Falta: media queries, responsive, `:focus-visible`. |
 | JavaScript | 🟨 | Su punto más fuerte: let/const, reasignación, concatenación y orden de operaciones bien explicados. |
-| Git y GitHub | 🟨 | Hizo su primer repo, commit y push. Entiende el ciclo carpeta → stage → commit → push (con la analogía del álbum de fotos). Ya escribe commits con un verbo en presente. Falta: mensajes más específicos, ramas, README. |
-| Terminal (PowerShell) | 🟨 | pwd, ls, mkdir, cd, mv. Lee errores y los corrige solo (`mkir`). Le costó armar rutas: origen vs. destino. Eligió PowerShell en lugar de CMD. Ojo: en `mv` escribir siempre origen **y** destino. |
-| VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). |
+| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo init → status → add → status → commit. Lee las instrucciones de GitHub y elige cuáles aplican (descartó `git branch -M main` porque `git status` ya decía main). Falta: mensajes que completen "Este commit…" (no en primera persona), entender bien qué es `remote`, ramas, README. |
+| Terminal (PowerShell) | 🟨 | pwd, ls, mkdir, cd, mv, cp, rm. Lee errores y los corrige solo. Usa comillas para nombres con espacios. Le cuestan las rutas relativas vs. completas. Sigue olvidando el destino en `cp`/`mv` y a veces no mira antes de `rm`. |
+| VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. |
 | Diseño (color, tipografía, espaciado) | 🟨 | Armó una paleta oscura con buen contraste (todas pasan WCAG AA, texto principal 13.9:1). Falta: tipografía, espaciado, jerarquía. |
 | Frameworks y bibliotecas | ⬜ | |
 | Bases de datos | ⬜ | |
@@ -32,7 +33,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | # | Proyecto | Estado | Repo | Link publicado |
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
-| 1 | Portafolio personal | 🔄 En curso · revisión hecha, mapa de 8 pasos | — (pendiente) | — |
+| 1 | Portafolio personal | 🔄 En curso · 3 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | — (GitHub Pages pendiente) |
 | 2 | Cotizador de presupuestos | ⬜ | — | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
@@ -73,6 +74,18 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Bien hecho:** preguntó antes de cambiar algo que no entendía ("¿por qué los tres iguales otra vez?") y mandó capturas para mostrar lo que veía.
 - **Concepto aclarado:** que `id` y `for` tengan que coincidir no significa que no se puedan cambiar: se cambian juntos (llave y cerradura). Tener los tres atributos iguales es normal.
 
+### Sesión 4 · 2026-12-14 · Portafolio a GitHub (≈1 h, de 0:54 a 1:55)
+- **Repaso:** `id` y `for` bien. `name` costó: primero "el nombre del elemento", después "quién envía". Se aclaró con la analogía del formulario del banco: `name` es el **rótulo del dato** que llega al enviar (`texto-idea = "..."`). `git add .` vs. por nombre: bien, pero al principio se salteó el "cuándo conviene".
+- **Error resuelto solo:** `cd Blog guille` fallaba porque el espacio parte el nombre en dos. Lo arregló con comillas, trayendo lo que ya sabía de `git commit -m "..."`.
+- **Decisión:** el portafolio sale de `OneDrive\Escritorio\Blog guille` a `C:\Users\guill\proyectos\portafolio`. Razones: sin espacios en el nombre, y OneDrive + Git sincronizando la misma carpeta se pisan. Todos los proyectos juntos.
+- **Concepto nuevo:** ruta relativa ("a dos cuadras de acá", depende de dónde estés) vs. completa ("Av. 25 de Mayo 450", funciona desde cualquier lado). `cp` copia y deja el original (más seguro que `mv`). `rm` borra sin papelera.
+- **Errores en el camino:** copió la carpeta en vez del CSS (se dio cuenta solo con `ls`), `style.css` en vez de `styles.css`, nombre de archivo en el medio de la ruta. Lo borró con `rm` y lo resolvió.
+- **Git solo:** `init` → `status` → `add index.html` / `add styles.css` → `status` → `commit`. Leyó `fatal: pathspec ... did not match` y corrigió el nombre. Eligió el bloque "push an existing repository" y descartó `git branch -M main` usando lo que mostraba `git status`. Repo publicado.
+- **Bien hecho:** frenar y preguntar antes de ejecutar comandos dudosos; verificar con `ls` y `git status`; usar una prueba para decidir en vez de copiar recetas.
+- **Para mejorar:** mensaje de commit en primera persona ("Comienzo… agrego…") → tiene que completar "Este commit…". Siempre escribir destino en `cp`. Mirar adentro antes de `rm`. Un solo tipo de barra en las rutas (`\` en Windows). `git remote add`: al principio lo confundió con "ya tengo un repo"; después lo explicó bien: es **agendar el contacto** de GitHub para que `push` sepa a dónde mandar.
+- **No recordó** la segunda razón para mudar la carpeta (el espacio en el nombre, que fue su primer error del día).
+- **Sesión a la 1 de la mañana:** se eligió la versión corta y se cumplió el objetivo.
+
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
@@ -83,7 +96,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 5 | CSS sin repetir (regla `h1…h6` borrada por herencia) | ✅ |
 | 6 | Responsive: que se vea bien en el celular (media queries) | ⬜ |
 | 7 | Accesibilidad: foco visible en el menú para quien navega con teclado | ⬜ |
-| 8 | Repo `portafolio` en GitHub + publicar en GitHub Pages | ⬜ |
+| 8 | Repo `portafolio` en GitHub ✅ + README ⬜ + publicar en GitHub Pages ⬜ | 🔄 |
 
 ## Dificultades a seguir
 - A veces se traba y abandona → achicar problemas, marcar el proceso, proponer pausas.
@@ -92,6 +105,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - Rutas de archivos: pensar "¿dónde está el archivo AHORA?" (origen) y "¿a dónde lo llevo?" (destino). Verificar con `ls` antes de mover.
 - A veces responde solo una parte de lo que se le pregunta (pasó 3 veces en la sesión 3). Truco: releer y contar cuántas preguntas hay antes de enviar.
 - Para pegar código en el chat: comillas invertidas ``` (no tildes ´´´).
+- Rutas: relativa (depende de dónde estás parado) vs. completa (empieza con `C:\` o `$HOME`). El archivo siempre va al final de la ruta.
+- Antes de `rm`, mirar qué hay adentro con `ls`.
 
 ## Glosario de inglés técnico
 | Término | Pronunciación aprox. | Significado | Ejemplo |
@@ -121,6 +136,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | viewport | viúport | parte de la pantalla donde se ve la página | `<meta name="viewport">` |
 | focus | fóukus | foco: el elemento activo (donde escribís o al que llegás con Tab) | *The textarea has focus* |
 | inherit | inhérit | heredar | *Color is inherited from body* |
+| fatal | féital | error grave: Git frena todo | *fatal: pathspec did not match any files* |
+| pathspec … did not match any files | páz-spek, did not mach éni fáils | la ruta que escribiste no coincide con ningún archivo | `git add style.css` (era `styles.css`) |
+| root-commit | rut kómit | commit raíz, la primera foto del álbum | `[main (root-commit) c784786]` |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -129,6 +147,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `code archivo` (desde la terminal) | Abrir un archivo en VS Code |
 | Ctrl + Ñ | Abrir o cerrar la terminal integrada de VS Code (en teclado en inglés: Ctrl + `) |
 | Ctrl + K, Ctrl + C / Ctrl + K, Ctrl + U | Comentar / descomentar las líneas seleccionadas |
+| Tab (en la terminal) | Autocompleta nombres de carpetas y archivos, y pone comillas si hay espacios |
+| Flecha ↑ (en la terminal) | Recupera el comando anterior para editarlo |
 
 ## Comandos de terminal y Git aprendidos
 | Comando | Qué hace |
@@ -156,6 +176,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `git remote add origin URL` | Agenda el repo de GitHub con el apodo `origin` |
 | `git push -u origin main` | Sube los commits a GitHub y deja la conexión recordada (después alcanza con `git push`) |
 | `git add .` | Pone en el stage **todo** lo que cambió en la carpeta (con pocos archivos, mejor nombrarlos) |
+| `cd "Blog guille"` | Las comillas hacen que un nombre con espacios llegue como una sola cosa |
+| `cp origen destino` | Copia un archivo y deja el original donde estaba |
+| `rm nombre` | Borra (sin papelera). Mirar antes con `ls` |
 
 ## Desafíos propuestos
 | Fecha | Desafío | ¿Hecho? |
@@ -163,3 +186,4 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-12 | Desde PowerShell: dentro de `proyectos`, crear la carpeta `prueba`, entrar, volver con `cd ..` y verificar con `ls`. Investigar qué hace `rmdir` y borrar `prueba`. | ⬜ |
 | 2026-12-13 | Reemplazar `progreso.md` en `aprendizaje` por esta versión y subirla sola: `git status`, `add`, `commit` con un mensaje que empiece con verbo, y `push`. Ver en GitHub que hay 2 commits. | ✅ |
 | 2026-12-13 | En el portafolio: encontrá y corregí los errores de tipeo (paso 2 del mapa). Pista: hay al menos 8. Se suben a GitHub en la sesión 4, cuando armemos el repo `portafolio`. | ⬜ |
+| 2026-12-14 | En `proyectos\portafolio`: corregí los errores de tipeo del portafolio (sigue pendiente el de la sesión 3) y subilos a GitHub con `status`, `add` por nombre, un `commit` que complete "Este commit…" y `push` (sin `-u origin main`: ya quedó agendado). | ⬜ |
