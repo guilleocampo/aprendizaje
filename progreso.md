@@ -7,9 +7,10 @@
 Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuelvan problemas reales, publicados en GitHub y en línea, para buscar trabajo en 3 a 5 meses (marzo–mayo 2027).
 
 ## Dónde estoy
-- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 3 de 8 pasos del mapa hechos (ver abajo)
-- **Hecho:** Proyecto 0 terminado. Portafolio movido a `C:\Users\guill\proyectos\portafolio` y subido a GitHub: https://github.com/guilleocampo/portafolio
-- **Próximo paso:** Sesión 5 → punto 1 del mapa: el propósito de la página (¿blog o portafolio? ¿qué tiene que saber en 10 segundos alguien que contrata?). Después: README desde VS Code y publicar en GitHub Pages.
+- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 4 de 8 pasos del mapa hechos (ver abajo)
+- **Hecho:** Proyecto 0 terminado. Portafolio en `C:\Users\guill\proyectos\portafolio` y en GitHub: https://github.com/guilleocampo/portafolio. Propósito definido: **portafolio** (no blog) para clientes pyme y reclutadores.
+- **⚠️ Pendiente:** hay **2 commits sin subir** (`be12667` y `f47274e`). Hacer `git push` **desde casa**: la red del trabajo tiene un firewall que bloquea GitHub.
+- **Próximo paso:** Sesión 6 → paso 2 del mapa: corregir el texto (errores de tipeo + pasar todo a **voseo**, como el título). Después: README desde VS Code y publicar en GitHub Pages.
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
 
 ## Nivel por área
@@ -17,23 +18,23 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 
 | Área | Nivel | Notas |
 |---|---|---|
-| HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Falta: nombres descriptivos, formulario que envíe de verdad. |
+| HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Falta: formulario que envíe de verdad. |
 | CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Falta: media queries, responsive, `:focus-visible`. |
 | JavaScript | 🟨 | Su punto más fuerte: let/const, reasignación, concatenación y orden de operaciones bien explicados. |
-| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo init → status → add → status → commit. Lee las instrucciones de GitHub y elige cuáles aplican (descartó `git branch -M main` porque `git status` ya decía main). Falta: mensajes que completen "Este commit…" (no en primera persona), entender bien qué es `remote`, ramas, README. |
+| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Falta: mensajes que empiecen con **verbo** (a veces vuelve al sustantivo: "Cambios…", "Reemplazos…"), ramas, README. |
 | Terminal (PowerShell) | 🟨 | pwd, ls, mkdir, cd, mv, cp, rm. Lee errores y los corrige solo. Usa comillas para nombres con espacios. Le cuestan las rutas relativas vs. completas. Sigue olvidando el destino en `cp`/`mv` y a veces no mira antes de `rm`. |
 | VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. |
-| Diseño (color, tipografía, espaciado) | 🟨 | Armó una paleta oscura con buen contraste (todas pasan WCAG AA, texto principal 13.9:1). Falta: tipografía, espaciado, jerarquía. |
+| Diseño (color, tipografía, espaciado) | 🟨 | Armó una paleta oscura con buen contraste (todas pasan WCAG AA, texto principal 13.9:1). Sesión 5: propuesta de valor (frase de 10 segundos), públicos de la página y CTA. Falta: tipografía, espaciado, jerarquía visual en CSS. |
 | Frameworks y bibliotecas | ⬜ | |
 | Bases de datos | ⬜ | |
 | Backend | ⬜ | |
-| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. |
+| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. |
 
 ## Proyectos del portafolio
 | # | Proyecto | Estado | Repo | Link publicado |
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
-| 1 | Portafolio personal | 🔄 En curso · 3 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | — (GitHub Pages pendiente) |
+| 1 | Portafolio personal | 🔄 En curso · 4 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | — (GitHub Pages pendiente) |
 | 2 | Cotizador de presupuestos | ⬜ | — | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
@@ -86,11 +87,25 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **No recordó** la segunda razón para mudar la carpeta (el espacio en el nombre, que fue su primer error del día).
 - **Sesión a la 1 de la mañana:** se eligió la versión corta y se cumplió el objetivo.
 
+### Sesión 5 · 2026-12-14 · Propósito del portafolio (≈2 h 30 min, de 9:16 a 11:45)
+- **Repaso:** dijo las **dos razones** de la mudanza (OneDrive + Git se pisan, y el espacio en el nombre): mejoró respecto de la sesión 4. Precisión: Git trabaja local, el que sincroniza solo es OneDrive; los dos tocan `.git` a la vez.
+- **Orden de tareas:** antes de corregir errores de tipeo, decidió que no convenía corregir el párrafo del "blog" porque se iba a reescribir. Bien razonado: primero lo que decide, después los detalles.
+- **Propósito decidido:** **portafolio** (no blog). Dos públicos: clientes pyme (CTA: "que coticemos su próximo proyecto") y reclutadores (que miren los proyectos y lo contacten). Los dos terminan en el contacto → el formulario es clave.
+- **Frase de 10 segundos (propuesta de valor):** pasó de "Aprendiendo, creando y construyendo mi camino" a ofrecer landing pages, sitios web, tiendas online y automatizaciones para pymes, en 3 versiones. Sumó las automatizaciones (su experiencia real con System IARG). La tienda online es un proyecto real con otro dev: al sumarla, aclarar **qué parte hizo él**.
+- **HTML:** header → `Guillermo Ocampo | Junior Developer`; `h2` de Inicio → *"Llevá tu negocio a internet y ahorrá tiempo"*. Eligió ese título comparando 4 opciones y justificando ("ahorrar tiempo es lo más valioso"). Sacó el nombre repetido, pasó servicios a minúscula, corrigió "pequeñas y medianas PyMES" (redundante) y dejó el punto afuera del `strong`.
+- **Conceptos:** jerarquía (el título dice lo que importa, como la tapa de un diario); `strong` = importancia, no negrita; propuesta de valor; *call to action*.
+- **Depuración real 1:** `git status` decía "nothing to commit" porque VS Code tenía abierto el `index.html` de **OneDrive**. Lo encontró solo revisando dónde estaba parado.
+- **Depuración real 2:** `git push` falló con `SEC_E_UNTRUSTED_ROOT`. Probó GitHub en Chrome y encontró la causa: el **firewall de la red del trabajo** (intercepta los certificados). No se desactiva la verificación SSL: se pushea desde casa. Aprendió que Git funciona sin internet salvo `push`.
+- **Git:** `--amend` para corregir el mensaje de un commit no pusheado ("Cambios en sobre mí" → "Reemplaza la sección Inicio"). `git log --oneline`.
+- **Bien hecho:** decir "no estoy entendiendo" en vez de adivinar; investigar los errores con pruebas; elegir con criterio y explicar por qué; querer seguir y terminar el paso.
+- **Para mejorar:** mensajes de commit con verbo (el último fue "Reemplazos…"). Releer lo que pega antes de enviar (dijo "saco mi nombre" y seguía en el código). Contar las preguntas: la traducción del cartel de Chrome quedó sin responder. Escribe sin ñ por cambiar el idioma del teclado: se sugirió `Windows + Espacio` o el teclado "EE. UU. Internacional" (`AltGr + N` = ñ).
+- **Detalle pendiente:** el `h2` tiene un espacio y un punto al final ("tiempo .") → los títulos van sin punto.
+
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
-| 1 | Propósito: ¿blog o portafolio? El `<title>` dice "Blog de Guille". Pensar en quien contrata. | ⬜ |
-| 2 | Texto: errores de tipeo (presnetes, enseniarles, historira, solcitud…) y mezcla de vos/tú/ustedes | ⬜ |
+| 1 | Propósito: portafolio para clientes pyme y reclutadores. Header y sección Inicio reescritos. | ✅ |
+| 2 | Texto: errores de tipeo (`<title>` "Portafolios", "Sobre mi" del footer, "aqui", "contacto") y pasar **todo a voseo** (formulario: deseas, puedes, Escribe) | 🔄 |
 | 3 | Nombres claros (`textarea` → `texto-idea`) | ✅ |
 | 4 | Formulario que envíe de verdad (hoy `action="#"` no manda nada) | ⬜ |
 | 5 | CSS sin repetir (regla `h1…h6` borrada por herencia) | ✅ |
@@ -107,6 +122,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - Para pegar código en el chat: comillas invertidas ``` (no tildes ´´´).
 - Rutas: relativa (depende de dónde estás parado) vs. completa (empieza con `C:\` o `$HOME`). El archivo siempre va al final de la ruta.
 - Antes de `rm`, mirar qué hay adentro con `ls`.
+- Ojo con tener **dos copias** del proyecto: en VS Code, pasar el mouse por la pestaña para ver la ruta del archivo que estás editando.
+- Mensajes de commit: verbo en presente ("Reemplaza", "Agrega", "Corrige"), no sustantivo ("Cambios", "Reemplazos").
 
 ## Glosario de inglés técnico
 | Término | Pronunciación aprox. | Significado | Ejemplo |
@@ -139,6 +156,14 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | fatal | féital | error grave: Git frena todo | *fatal: pathspec did not match any files* |
 | pathspec … did not match any files | páz-spek, did not mach éni fáils | la ruta que escribiste no coincide con ningún archivo | `git add style.css` (era `styles.css`) |
 | root-commit | rut kómit | commit raíz, la primera foto del álbum | `[main (root-commit) c784786]` |
+| typo | táipo | error de tipeo | *There is a typo on line 30* |
+| call to action (CTA) | col tu ákshon | llamado a la acción: el botón o texto que dice qué hacer | *"Pedí tu presupuesto" is the CTA* |
+| amend | amén(d) | enmendar, corregir | `git commit --amend` |
+| unable to access | anéibol tu ákses | no se pudo acceder / conectar | *fatal: unable to access 'https://github.com/...'* |
+| untrusted | antrásted | no confiable | *SEC_E_UNTRUSTED_ROOT* |
+| certificate | sertífiket | certificado: el "DNI" de un sitio web | *NET::ERR_CERT_AUTHORITY_INVALID* |
+| ahead of | ajéd of | adelante de (tenés commits que GitHub todavía no tiene) | *Your branch is ahead of 'origin/main' by 2 commits* |
+| debugging | dibáguing | depurar: buscar y arreglar errores | *I spent the morning debugging* |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -149,6 +174,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | Ctrl + K, Ctrl + C / Ctrl + K, Ctrl + U | Comentar / descomentar las líneas seleccionadas |
 | Tab (en la terminal) | Autocompleta nombres de carpetas y archivos, y pone comillas si hay espacios |
 | Flecha ↑ (en la terminal) | Recupera el comando anterior para editarlo |
+| Ctrl + G | Ir a una línea (escribís el número y Enter) |
+| Pasar el mouse por la pestaña | Muestra la ruta completa del archivo abierto |
+| Windows + Espacio (Windows) | Cambia el idioma del teclado rápido |
 
 ## Comandos de terminal y Git aprendidos
 | Comando | Qué hace |
@@ -179,6 +207,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `cd "Blog guille"` | Las comillas hacen que un nombre con espacios llegue como una sola cosa |
 | `cp origen destino` | Copia un archivo y deja el original donde estaba |
 | `rm nombre` | Borra (sin papelera). Mirar antes con `ls` |
+| `git commit --amend -m "..."` | Reemplaza el mensaje del último commit (solo si todavía no lo pusheaste) |
+| `git log --oneline` | Historial de commits, uno por línea. `HEAD -> main` = dónde estás; `origin/main` = lo que tiene GitHub |
 
 ## Desafíos propuestos
 | Fecha | Desafío | ¿Hecho? |
@@ -186,4 +216,5 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-12 | Desde PowerShell: dentro de `proyectos`, crear la carpeta `prueba`, entrar, volver con `cd ..` y verificar con `ls`. Investigar qué hace `rmdir` y borrar `prueba`. | ⬜ |
 | 2026-12-13 | Reemplazar `progreso.md` en `aprendizaje` por esta versión y subirla sola: `git status`, `add`, `commit` con un mensaje que empiece con verbo, y `push`. Ver en GitHub que hay 2 commits. | ✅ |
 | 2026-12-13 | En el portafolio: encontrá y corregí los errores de tipeo (paso 2 del mapa). Pista: hay al menos 8. Se suben a GitHub en la sesión 4, cuando armemos el repo `portafolio`. | ⬜ |
-| 2026-12-14 | En `proyectos\portafolio`: corregí los errores de tipeo del portafolio (sigue pendiente el de la sesión 3) y subilos a GitHub con `status`, `add` por nombre, un `commit` que complete "Este commit…" y `push` (sin `-u origin main`: ya quedó agendado). | ⬜ |
+| 2026-12-14 (s4) | En `proyectos\portafolio`: corregí los errores de tipeo del portafolio (sigue pendiente el de la sesión 3) y subilos a GitHub con `status`, `add` por nombre, un `commit` que complete "Este commit…" y `push` (sin `-u origin main`: ya quedó agendado). | ⬜ |
+| 2026-12-14 (s5) | Desde casa: `git push` de los 2 commits y verificá en GitHub que aparecen 3. Extra: pasá el formulario a voseo ("deseas" → "querés"…) y sacale el " ." al `h2`. | ⬜ |
