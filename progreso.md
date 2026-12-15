@@ -7,10 +7,12 @@
 Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuelvan problemas reales, publicados en GitHub y en línea, para buscar trabajo en 3 a 5 meses (marzo–mayo 2027).
 
 ## Dónde estoy
-- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 5 de 8 pasos del mapa hechos (ver abajo)
+- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 6 de 8 pasos del mapa hechos (ver abajo)
 - **Hecho:** Proyecto 0 terminado. Portafolio en `C:\Users\guill\proyectos\portafolio` y en GitHub: https://github.com/guilleocampo/portafolio. Propósito definido: **portafolio** (no blog) para clientes pyme y reclutadores.
-- **Todo subido a GitHub** (último commit `837929a`). Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
-- **Próximo paso:** Sesión 6 → README desde VS Code y **publicar en GitHub Pages** (tener el link en línea). Después: paso 6 (responsive) y paso 4 (formulario que envíe de verdad).
+- **🌐 Publicado:** https://guilleocampo.github.io/portafolio/ (GitHub Pages, rama `main`, carpeta raíz). Cada `push` a `main` actualiza la página en 1 o 2 minutos.
+- **Todo subido a GitHub**, con README. Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
+- **Forma de trabajo nueva (pedida por Guillermo):** cada cambio real va en **su propia rama** y después se une a `main`. Se usan la terminal **y** el panel Source Control de VS Code, viendo a qué comando equivale cada botón.
+- **Próximo paso:** Sesión 7 → **primera rama** (`git branch`, `git switch`, merge) trabajando el **paso 6: responsive** (header que se desborda en el celular, formulario amontonado, links del footer sin estilo). Después: paso 4 (formulario real con Formspree o Web3Forms).
 - **Borrador de contenido:** `portafolio/contenido-borrador.md` (archivos del proyecto).
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
 
@@ -22,20 +24,20 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Falta: formulario que envíe de verdad. |
 | CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Falta: media queries, responsive, `:focus-visible`. |
 | JavaScript | 🟨 | Su punto más fuerte: let/const, reasignación, concatenación y orden de operaciones bien explicados. |
-| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Falta: mensajes que empiecen con **verbo** (a veces vuelve al sustantivo: "Cambios…", "Reemplazos…"), ramas, README. |
+| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Sesión 6: publicó con GitHub Pages, hizo su primer commit + Sync desde el panel Source Control de VS Code y entiende que Sync = pull + push. Falta: ramas y merge, mensajes en tercera persona ("Crea", no "Creo"). |
 | Terminal (PowerShell) | 🟨 | pwd, ls, mkdir, cd, mv, cp, rm. Lee errores y los corrige solo. Usa comillas para nombres con espacios. Le cuestan las rutas relativas vs. completas. Sigue olvidando el destino en `cp`/`mv` y a veces no mira antes de `rm`. |
-| VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. |
+| VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. Panel Source Control (U = untracked, M = modified, + = add, Commit, Sync). Ctrl + Shift + V (vista previa de Markdown). |
 | Diseño (color, tipografía, espaciado) | 🟨 | Armó una paleta oscura con buen contraste (todas pasan WCAG AA, texto principal 13.9:1). Sesión 5: propuesta de valor (frase de 10 segundos), públicos de la página y CTA. Falta: tipografía, espaciado, jerarquía visual en CSS. |
 | Frameworks y bibliotecas | ⬜ | |
 | Bases de datos | ⬜ | |
 | Backend | ⬜ | |
-| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. |
+| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. Sesión 6: *deploy*, *branch*, *root*, *live*, *up to date*. |
 
 ## Proyectos del portafolio
 | # | Proyecto | Estado | Repo | Link publicado |
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
-| 1 | Portafolio personal | 🔄 En curso · 5 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | — (GitHub Pages pendiente) |
+| 1 | Portafolio personal | 🔄 En curso · 6 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
 | 2 | Cotizador de presupuestos | ⬜ | — | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
@@ -124,6 +126,17 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Explicó con sus palabras:** el link del footer sabe a dónde ir por la relación entre el `href="#servicios"` y el `id="servicios"` de la sección. Correcto. Precisión: el `#` significa "buscá este `id` dentro de esta misma página".
 - **Pendientes mínimos:** espacios en `Prototipo `, `comercio. `, dentro del `h1`, al inicio del `strong` y de algunos `<p>`. Menú "Sobre Mí" vs. footer "Sobre mí": elegir uno.
 
+### Sesión 6 · 2026-12-14 · Portafolio publicado en internet (≈1 h 30 min, de 20:58 a 22:30)
+- **Repaso:** explicó bien *ahead of origin/main*, pero no dijo qué comando lo arregla (`git push`). Probó `git log --oneline` en vez de contestar de memoria. 👏
+- **Desafío de la sesión 5 hecho:** espacios sobrantes y "Sobre mí". Investigó GitHub Pages solo: "hosting gratuito para sitios estáticos (HTML, CSS, JS)".
+- **Buena pregunta propia:** "¿Es momentáneo? El formulario no llega a ningún lado." → GitHub Pages es gratis y permanente. Sitio **estático** = folleto impreso (todos reciben lo mismo); **dinámico** = mozo que arma el pedido. Formulario: un servicio como Formspree o Web3Forms ahora (paso 4); backend propio más adelante.
+- **GitHub Pages:** verificó que `index.html` estuviera en la raíz (la "puerta de entrada"). Primero entró a los Settings de su **cuenta** en lugar de los del **repo** → truco: mirar la URL para saber *de quién* es la página. Activó Pages (rama `main`, `/ (root)`). **Página online.**
+- **Probó en el celular** y diagnosticó solo "falta responsive". Se vio: el header se desborda (hay que deslizar hacia el costado), el formulario está amontonado, los links del footer quedan azules y casi no se leen, y el menú todavía dice "Sobre **M**í".
+- **README:** pidió que se lo entregara hecho (decisión suya). Cambió la descripción con sus palabras ("sitios corporativos", "PyMEs"). Commit "Creo el archivo README.md" (tendría que ser "Crea…").
+- **Primer commit desde VS Code:** panel Source Control, `+` = `git add archivo` (no `git add .`), Commit y **Sync Changes** = `git pull` + `git push`.
+- **Explicó con sus palabras:** "git push sube mis cambios a GitHub y actualiza la rama principal, y eso afecta a mi página". Correcto. Precisión: no es en tiempo real (tarda 1 o 2 minutos) y **solo `main`** actualiza la página. Por eso conviene trabajar en ramas: lo que está a medio hacer no se publica.
+- **Para mejorar:** sigue respondiendo solo una parte de lo que se le pregunta (pasó 3 veces). Dio vuelta *ahead of*: la que está **atrás** es GitHub, no tu compu.
+
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
@@ -134,7 +147,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 5 | CSS sin repetir (regla `h1…h6` borrada por herencia) | ✅ |
 | 6 | Responsive: que se vea bien en el celular (media queries) | ⬜ |
 | 7 | Accesibilidad: foco visible en el menú para quien navega con teclado | ⬜ |
-| 8 | Repo `portafolio` en GitHub ✅ + README ⬜ + publicar en GitHub Pages ⬜ | 🔄 |
+| 8 | Repo `portafolio` en GitHub + README + publicado en GitHub Pages | ✅ |
 
 ## Dificultades a seguir
 - A veces se traba y abandona → achicar problemas, marcar el proceso, proponer pausas.
@@ -146,7 +159,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - Rutas: relativa (depende de dónde estás parado) vs. completa (empieza con `C:\` o `$HOME`). El archivo siempre va al final de la ruta.
 - Antes de `rm`, mirar qué hay adentro con `ls`.
 - Ojo con tener **dos copias** del proyecto: en VS Code, pasar el mouse por la pestaña para ver la ruta del archivo que estás editando.
-- Mensajes de commit: verbo en presente ("Reemplaza", "Agrega", "Corrige"), no sustantivo ("Cambios", "Reemplazos").
+- Mensajes de commit: verbo en presente y en tercera persona ("Reemplaza", "Agrega", "Crea"), no sustantivo ("Cambios") ni primera persona ("Creo"). Truco: completa la frase "Este commit…".
+- *ahead of origin/main* = tu compu está **adelante** y GitHub está **atrás** (le falta tu commit).
+- Settings de la **cuenta** (`github.com/settings`) ≠ Settings del **repo** (`github.com/usuario/repo/settings`). Mirá la URL.
 
 ## Glosario de inglés técnico
 | Término | Pronunciación aprox. | Significado | Ejemplo |
@@ -189,6 +204,13 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | debugging | dibáguing | depurar: buscar y arreglar errores | *I spent the morning debugging* |
 | frontend / backend | frónt-end / bák-end | la parte que ve el usuario / la parte del servidor y los datos | *I'm in charge of the frontend* |
 | whitespace | uáit-spéis | espacios en blanco (HTML junta varios en uno) | *HTML collapses whitespace* |
+| deploy / deployed | diplói / diplóid | desplegar, publicar un sitio / publicado | *Last deployed by guilleocampo* |
+| branch | branch | rama | *Deploy from a branch* |
+| root | rut | raíz, la carpeta principal del proyecto | `/ (root)` |
+| live | láiv | en vivo, publicado y funcionando | *Your site is live at…* |
+| up to date | ap tu déit | al día (tu compu y GitHub tienen lo mismo) | *Your branch is up to date with 'origin/main'* |
+| pull | pul | tirar, traer: bajar de GitHub lo que no tenés | `git pull` |
+| untracked / modified (U / M) | antrákt / módifaid | sin seguimiento / modificado | letras al lado del archivo en VS Code |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -204,6 +226,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | Shift + Alt + F | Formatear documento (acomoda la sangría sola) |
 | Pasar el mouse por la pestaña | Muestra la ruta completa del archivo abierto |
 | Windows + Espacio (Windows) | Cambia el idioma del teclado rápido |
+| Ctrl + Shift + V | Vista previa de un archivo Markdown (README.md) |
+| Panel Source Control (ícono de ramitas) | `+` = add · caja de mensaje + Commit = commit · Sync Changes = pull + push |
 
 ## Comandos de terminal y Git aprendidos
 | Comando | Qué hace |
@@ -236,6 +260,8 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `rm nombre` | Borra (sin papelera). Mirar antes con `ls` |
 | `git commit --amend -m "..."` | Reemplaza el mensaje del último commit (solo si todavía no lo pusheaste) |
 | `git log --oneline` | Historial de commits, uno por línea. `HEAD -> main` = dónde estás; `origin/main` = lo que tiene GitHub |
+| `New-Item README.md` | Crea un archivo vacío (*new item* = elemento nuevo) |
+| `git pull` | Trae de GitHub los commits que tu compu no tiene (lo contrario de `push`) |
 
 ## Desafíos propuestos
 | Fecha | Desafío | ¿Hecho? |
@@ -245,4 +271,5 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-13 | En el portafolio: encontrá y corregí los errores de tipeo (paso 2 del mapa). Pista: hay al menos 8. Se suben a GitHub en la sesión 4, cuando armemos el repo `portafolio`. | ⬜ |
 | 2026-12-14 (s4) | En `proyectos\portafolio`: corregí los errores de tipeo del portafolio (sigue pendiente el de la sesión 3) y subilos a GitHub con `status`, `add` por nombre, un `commit` que complete "Este commit…" y `push` (sin `-u origin main`: ya quedó agendado). | ⬜ |
 | 2026-12-14 (s5) | Desde casa: `git push` de los commits y verificá en GitHub. Extra: pasá el formulario a voseo y sacale el " ." al `h2`. | ✅ |
-| 2026-12-14 (s5, cierre) | Arreglá los espacios sobrantes y unificá "Sobre Mí"/"Sobre mí". Investigá qué es **GitHub Pages** (en inglés: *"GitHub Pages documentation"*) y traé una pregunta para la sesión 6. | ⬜ |
+| 2026-12-14 (s5, cierre) | Arreglá los espacios sobrantes y unificá "Sobre Mí"/"Sobre mí". Investigá qué es **GitHub Pages** (en inglés: *"GitHub Pages documentation"*) y traé una pregunta para la sesión 6. | ✅ |
+| 2026-12-14 (s6) | Mandale el link de tu portafolio a una persona de confianza y pedile que lo abra en su celular y te diga **una** cosa que no se entiende. Extra: buscá en inglés *"git branch"* y traé con tus palabras qué es una rama. | ⬜ |
