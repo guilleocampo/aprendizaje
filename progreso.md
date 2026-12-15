@@ -7,13 +7,15 @@
 Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuelvan problemas reales, publicados en GitHub y en línea, para buscar trabajo en 3 a 5 meses (marzo–mayo 2027).
 
 ## Dónde estoy
-- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 7 de 8 pasos del mapa hechos (ver abajo)
+- **Proyecto actual:** Proyecto 1 · Mi portafolio personal · 7 de 8 pasos del mapa hechos: solo falta el paso 7 (accesibilidad)
 - **Hecho:** Proyecto 0 terminado. Portafolio en `C:\Users\guill\proyectos\portafolio` y en GitHub: https://github.com/guilleocampo/portafolio. Propósito definido: **portafolio** (no blog) para clientes pyme y reclutadores.
 - **🌐 Publicado:** https://guilleocampo.github.io/portafolio/ (GitHub Pages, rama `main`, carpeta raíz). Cada `push` a `main` actualiza la página en 1 o 2 minutos.
 - **Todo subido a GitHub**, con README. Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
 - **Forma de trabajo nueva (pedida por Guillermo):** cada cambio real va en **su propia rama** y después se une a `main`. Se usan la terminal **y** el panel Source Control de VS Code, viendo a qué comando equivale cada botón.
 - **📱 Responsive terminado (sesión 8):** rama `fix/responsive` unida a `main` con el **pull request #1** (merge 4aedb06). La página online ya se ve bien en el celular (probado en su teléfono).
-- **Próximo paso:** Sesión 9 → paso 4 del mapa: **formulario que envíe de verdad** (Formspree o Web3Forms), en una rama nueva (`feature/...`). Antes: borrar `fix/responsive` en GitHub si quedó, y `git fetch --prune`.
+- **✉️ Formulario real (sesión 9):** conectado a **Formspree** (`action` = su *endpoint*, `method="post"`). Rama `feature/formulario` unida a `main` con el **pull request #2** (merge cc00afb). Probado online desde el celular: los mensajes llegan a su mail. Plan gratis: 50 mensajes por mes.
+- **Próximo paso:** Sesión 10 → paso 7 del mapa: **accesibilidad** (`:focus-visible` en el menú y los botones, navegar con Tab) en una rama `fix/...` o `feature/...`. Con eso el Proyecto 1 queda terminado (8 de 8). Antes: borrar `feature/formulario` en GitHub si quedó, y `git fetch --prune`.
+- **Mejora futura (cuando sepa JS):** que al enviar el formulario la persona **no se vaya** a la página de Formspree (enviar con JavaScript y mostrar un mensaje de gracias en la misma página).
 - **Borrador de contenido:** `portafolio/contenido-borrador.md` (archivos del proyecto).
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
 
@@ -22,23 +24,23 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 
 | Área | Nivel | Notas |
 |---|---|---|
-| HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Falta: formulario que envíe de verdad. |
+| HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Sesión 9: entiende `action` (a **dónde** va la carta), `method` (GET = datos a la vista en la dirección; POST = adentro del sobre) y `name` (la etiqueta de cada dato que llega). Leyó una dirección GET (`?`, `&`, `%40` = @, `+` = espacio). |
 | CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Sesión 7: primera **media query** (`@media (max-width: 768px)`, al final del archivo); entiende que `flex-direction` solo acomoda a los **hijos directos** (header → h1 y nav; nav ul → los li, "nietos"), y que un cambio solo para celular va **dentro** de la media query. Usa DevTools en modo celular. Sesión 8: distingue elementos **inline** y **block**; formulario con `display: flex` + `column` + `gap` + `max-width` en la **regla general** (no en la media query, porque el problema también estaba en la compu); selectores agrupados con coma sin repetir código; `margin-top` en el footer; lee el diagrama de cajas de DevTools y busca desbordes con `* { outline }`. Falta: `:focus-visible`. |
 | JavaScript | 🟨 | Su punto más fuerte: let/const, reasignación, concatenación y orden de operaciones bien explicados. |
-| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Sesión 6: publicó con GitHub Pages, hizo su primer commit + Sync desde el panel Source Control de VS Code y entiende que Sync = pull + push. Sesión 7: **primera rama** (`git branch`, `git switch`), primer commit en rama con buen mensaje, y **Publish Branch** (= `git push -u origin rama`). Lee `git log --oneline` y ve que `main` no cambia. Sesión 8: commits chicos y separados por tema (CSS por un lado, texto por otro), **primer pull request** (#1), revisión en *Files changed*, merge, Delete branch, `git switch main` + `git pull`. Falta: resolver un conflicto, `git fetch --prune`. |
+| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Sesión 6: publicó con GitHub Pages, hizo su primer commit + Sync desde el panel Source Control de VS Code y entiende que Sync = pull + push. Sesión 7: **primera rama** (`git branch`, `git switch`), primer commit en rama con buen mensaje, y **Publish Branch** (= `git push -u origin rama`). Lee `git log --oneline` y ve que `main` no cambia. Sesión 8: commits chicos y separados por tema (CSS por un lado, texto por otro), **primer pull request** (#1), revisión en *Files changed*, merge, Delete branch, `git switch main` + `git pull`. Sesión 9: `git fetch --prune`, `git branch -a`, `git commit --amend` antes de subir, **segundo pull request** (#2) hecho solo. Falta: resolver un conflicto; respetar el orden `git pull` → después borrar la rama. |
 | Terminal (PowerShell) | 🟨 | pwd, ls, mkdir, cd, mv, cp, rm. Lee errores y los corrige solo. Usa comillas para nombres con espacios. Le cuestan las rutas relativas vs. completas. Sigue olvidando el destino en `cp`/`mv` y a veces no mira antes de `rm`. |
 | VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. Panel Source Control (U = untracked, M = modified, + = add, Commit, Sync). Ctrl + Shift + V (vista previa de Markdown). Live Server. Esquina inferior izquierda = rama actual (clic para cambiar o crear). |
 | Diseño (color, tipografía, espaciado) | 🟨 | Armó una paleta oscura con buen contraste (todas pasan WCAG AA, texto principal 13.9:1). Sesión 5: propuesta de valor (frase de 10 segundos), públicos de la página y CTA. Falta: tipografía, espaciado, jerarquía visual en CSS. |
 | Frameworks y bibliotecas | ⬜ | |
 | Bases de datos | ⬜ | |
-| Backend | ⬜ | |
-| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. Sesión 6: *deploy*, *branch*, *root*, *live*, *up to date*. Sesión 7: *switch*, *merge*, *invalid reference*, *media query*, *publish*, *pull request*. Sesión 8: *overflow*, *inline/block*, *visited*, *base/compare*, *wants to*, *merged*. |
+| Backend | 🟨 | Sesión 9: primer contacto con un backend "prestado" (Formspree recibe el formulario y lo reenvía por mail). |
+| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. Sesión 6: *deploy*, *branch*, *root*, *live*, *up to date*. Sesión 7: *switch*, *merge*, *invalid reference*, *media query*, *publish*, *pull request*. Sesión 8: *overflow*, *inline/block*, *visited*, *base/compare*, *wants to*, *merged*. Sesión 9: *prune*, *all*, *submit*, *endpoint*, *sign up*, *behind*; leyó el *warning* de `git branch -d`. |
 
 ## Proyectos del portafolio
 | # | Proyecto | Estado | Repo | Link publicado |
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
-| 1 | Portafolio personal | 🔄 En curso · 7 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
+| 1 | Portafolio personal | 🔄 En curso · 7 de 8 pasos (falta accesibilidad) | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
 | 2 | Cotizador de presupuestos | ⬜ | — | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
@@ -159,13 +161,24 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Pregunta propia:** "¿por qué la terminal se queda trabada después de `git log`?" → es el paginador (`:`), se sale con **q**.
 - **Para mejorar:** confundir a quién va cada propiedad (al padre o al hijo) pasó 3 veces hoy. A veces todavía saltea el "por qué".
 
+### Sesión 9 · 2026-12-15 · El formulario envía mensajes de verdad (≈1 h 25 min, de 18:47 a 20:15, desde casa)
+- **Repaso:** contestó las dos preguntas. Le faltó el "quién acomoda a quién": el **`form` (padre)** acomoda a sus **hijos directos** (`label`, `input`, `textarea`, `button`). `name` = la **etiqueta del frasco**: sin `name`, el dato no se envía.
+- **Desafío de la sesión 8:** borró `fix/responsive` y definió Formspree ("un servidor que actúa como backend para formularios"). Aprendió que `git branch` solo muestra ramas **locales**: con `git fetch --prune` vio `[deleted] -> origin/fix/responsive`, y con `git branch -a` (*all*) ve también las `remotes/origin/...`.
+- **Rama:** creó `feature/formulario` solo (`git branch` + `git switch`). Explicó bien **feature** (agrega algo nuevo) vs. **fix** (arregla algo roto). Atajo visto: `git switch -c`.
+- **Cómo viaja un formulario (analogía de la carta):** `action` = **a dónde** va el sobre (no "de dónde"), `method` = cómo viaja (GET a la vista, POST adentro del sobre), `name` = etiqueta de cada dato. Experimento: con POST no se veía nada en la dirección y **dedujo solo que era por el `method`** 👏. Con GET vio `?nombre=...&email=...%40...` y entendió por qué POST para un contacto.
+- **Formspree:** creó la cuenta y el formulario, puso el *endpoint* en el `action`, probó con Live Server: página de "gracias" de Formspree y **el mail llegó**. Explicó la cadena (le faltó el eslabón de Formspree reenviando por mail).
+- **Commit y PR:** commit desde VS Code, lo mejoró con `--amend` antes de subir ("Conecta el formulario de contacto con Formspace", quedó el typo *Formspace*). **Pull request #2** hecho solo: leyó `base: main ← compare: feature/formulario`, revisó que solo cambió el `action`, merge (cc00afb). **Probado online desde el celular: funciona.** 🎉
+- **Tropiezo:** hizo `git switch main` y borró la rama **sin `git pull`** → Git avisó *behind by 2 commits* y un *warning* al borrar. Lo arregló con **Sync**. Orden correcto: `git switch main` → `git pull` → recién ahí borrar la rama.
+- **Al cierre contestó lo pendiente:** la página online funciona porque GitHub Pages usa el `main` **de GitHub**, no el de su compu; Git sugería `git pull`. Limpieza: primero borrar la rama en GitHub, después `git fetch --prune`.
+- **Para mejorar:** sigue salteando partes de las preguntas (las completó cuando se le marcó). Copiar nombres propios en vez de escribirlos de memoria (Formspace/Formspree).
+
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
 | 1 | Propósito: portafolio para clientes pyme y reclutadores. Header y sección Inicio reescritos. | ✅ |
 | 2 | Texto: tipeo, voseo y reescritura profesional (Servicios nueva, Sobre mí, Proyectos, botón "Solicitar cotización") | ✅ |
 | 3 | Nombres claros (`textarea` → `texto-idea`) | ✅ |
-| 4 | Formulario que envíe de verdad (hoy `action="#"` no manda nada) | ⬜ |
+| 4 | Formulario que envíe de verdad: conectado a Formspree. Unido a `main` con el pull request #2 | ✅ |
 | 5 | CSS sin repetir (regla `h1…h6` borrada por herencia) | ✅ |
 | 6 | Responsive: header, menú, formulario y footer. Unido a `main` con el pull request #1 | ✅ |
 | 7 | Accesibilidad: foco visible en el menú para quien navega con teclado | ⬜ |
@@ -192,6 +205,10 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Scroll de costado en el celular = algo se desborda.** La página solo tiene que moverse para arriba y abajo.
 - Si algo se ve raro y no tiene sentido con tu código: **Ctrl + Shift + R** antes de buscar el error.
 - Antes de corregir, **describir bien el problema** ("encimado" no es lo mismo que "pegado").
+- **Después de un merge: `git switch main` → `git pull` → recién ahí `git branch -d`.** Si Git dice *behind*, tu compu está atrás.
+- `git branch` solo muestra ramas **locales**; para ver también las de GitHub, `git branch -a`.
+- Nombres propios (Formspree, GitHub): **copiarlos**, no escribirlos de memoria.
+- Precisión en las palabras: `action` es **a dónde** se envía, no "de dónde".
 
 ## Glosario de inglés técnico
 | Término | Pronunciación aprox. | Significado | Ejemplo |
@@ -256,6 +273,12 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | base / compare | béis / kompér | rama de destino / rama que traés | `base: main ← compare: fix/responsive` |
 | wants to | uónts tu | quiere | *guilleocampo wants to merge 5 commits into main* |
 | merged | merchd | unido, fusionado | *Pull request successfully merged and closed* |
+| prune | prun | podar (cortar ramas secas) | `git fetch --prune` |
+| all | ol | todas | `git branch -a` (*all*) |
+| submit | sab-MIT | enviar un formulario | `<button type="submit">` |
+| endpoint | ÉND-point | dirección a donde llegan los datos | *Your form's endpoint is https://formspree.io/f/...* |
+| sign up / log in | sain AP / log IN | registrarse / entrar con tu cuenta | *Sign up for free* |
+| behind | bi-JÁIND | atrás (lo contrario de *ahead*) | *Your branch is behind 'origin/main' by 2 commits* |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -322,6 +345,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `git switch main` + `git pull` | Volver a `main` y traer el merge que se hizo en GitHub |
 | `git branch -d nombre` | Borra una rama local **solo si ya está unida** (si no, te frena) |
 | `git fetch --prune` | Trae novedades de GitHub y limpia las ramas `origin/...` que ya se borraron allá |
+| `git branch -a` | Lista **todas** las ramas: las locales y las copias de GitHub (`remotes/origin/...`) |
+| `git switch -c nombre` | Crea la rama **y** te mueve a ella en un solo paso (*c* = *create*) |
+| `git branch -h` | Ayuda: muestra todas las opciones de `git branch` (*h* = *help*) |
 
 ## Desafíos propuestos
 | Fecha | Desafío | ¿Hecho? |
@@ -334,4 +360,5 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-14 (s5, cierre) | Arreglá los espacios sobrantes y unificá "Sobre Mí"/"Sobre mí". Investigá qué es **GitHub Pages** (en inglés: *"GitHub Pages documentation"*) y traé una pregunta para la sesión 6. | ✅ |
 | 2026-12-14 (s6) | Mandale el link de tu portafolio a una persona de confianza y pedile que lo abra en su celular y te diga **una** cosa que no se entiende. Extra: buscá en inglés *"git branch"* y traé con tus palabras qué es una rama. | 🟨 Extra hecho (rama) |
 | 2026-12-15 (s7) | En la rama `fix/responsive`: pasá "Sobre Mí" a "Sobre mí" en el menú **y** en el footer, hacé commit con buen mensaje y Sync. Extra: buscá en inglés *"what is a pull request"* y traé con tus palabras para qué sirve. | ✅ (hecho en la sesión 8, y el PR lo hizo en vivo) |
-| 2026-12-15 (s8) | Limpieza: si `fix/responsive` sigue en GitHub, borrala (pestaña *Branches*); después `git fetch --prune` y `git log --oneline -10` para ver que desapareció `origin/fix/responsive`. Extra: buscá en inglés *"Formspree"* y traé con tus palabras qué hace y cuánto cuesta. | ⬜ |
+| 2026-12-15 (s8) | Limpieza: si `fix/responsive` sigue en GitHub, borrala (pestaña *Branches*); después `git fetch --prune` y `git log --oneline -10` para ver que desapareció `origin/fix/responsive`. Extra: buscá en inglés *"Formspree"* y traé con tus palabras qué hace y cuánto cuesta. | ✅ (faltó el costo) |
+| 2026-12-15 (s9) | Mandale el link de tu portafolio a alguien de confianza y pedile que te escriba **por el formulario** desde su celular. ¿Te llegó? Extra: navegá tu portafolio **solo con la tecla Tab** (sin mouse) y anotá dónde no se ve en qué parte estás parado. Es la entrada a la sesión 10. | ⬜ |
