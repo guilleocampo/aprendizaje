@@ -12,7 +12,8 @@ Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuel
 - **🌐 Publicado:** https://guilleocampo.github.io/portafolio/ (GitHub Pages, rama `main`, carpeta raíz). Cada `push` a `main` actualiza la página en 1 o 2 minutos.
 - **Todo subido a GitHub**, con README. Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
 - **Forma de trabajo nueva (pedida por Guillermo):** cada cambio real va en **su propia rama** y después se une a `main`. Se usan la terminal **y** el panel Source Control de VS Code, viendo a qué comando equivale cada botón.
-- **Próximo paso:** Sesión 7 → **primera rama** (`git branch`, `git switch`, merge) trabajando el **paso 6: responsive** (header que se desborda en el celular, formulario amontonado, links del footer sin estilo). Después: paso 4 (formulario real con Formspree o Web3Forms).
+- **🌿 Rama abierta:** `fix/responsive` (publicada en GitHub). Tiene 1 commit: el header y el menú ya se acomodan en el celular. **Todavía no está unida a `main`**, así que la página online sigue igual.
+- **Próximo paso:** Sesión 8 → seguir en `fix/responsive`: formulario amontonado, links del footer azules y "Sobre Mí" → "Sobre mí" (en el menú **y** en el footer). Después: **pull request + merge a `main`** y verlo en el celular. Luego, paso 4 (formulario real con Formspree o Web3Forms).
 - **Borrador de contenido:** `portafolio/contenido-borrador.md` (archivos del proyecto).
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
 
@@ -22,22 +23,22 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | Área | Nivel | Notas |
 |---|---|---|
 | HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Falta: formulario que envíe de verdad. |
-| CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Falta: media queries, responsive, `:focus-visible`. |
+| CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Sesión 7: primera **media query** (`@media (max-width: 768px)`, al final del archivo); entiende que `flex-direction` solo acomoda a los **hijos directos** (header → h1 y nav; nav ul → los li, "nietos"), y que un cambio solo para celular va **dentro** de la media query. Usa DevTools en modo celular. Falta: terminar el responsive, `:focus-visible`. |
 | JavaScript | 🟨 | Su punto más fuerte: let/const, reasignación, concatenación y orden de operaciones bien explicados. |
-| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Sesión 6: publicó con GitHub Pages, hizo su primer commit + Sync desde el panel Source Control de VS Code y entiende que Sync = pull + push. Falta: ramas y merge, mensajes en tercera persona ("Crea", no "Creo"). |
+| Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Sesión 6: publicó con GitHub Pages, hizo su primer commit + Sync desde el panel Source Control de VS Code y entiende que Sync = pull + push. Sesión 7: **primera rama** (`git branch`, `git switch`), primer commit en rama con buen mensaje, y **Publish Branch** (= `git push -u origin rama`). Lee `git log --oneline` y ve que `main` no cambia. Falta: pull request y merge. |
 | Terminal (PowerShell) | 🟨 | pwd, ls, mkdir, cd, mv, cp, rm. Lee errores y los corrige solo. Usa comillas para nombres con espacios. Le cuestan las rutas relativas vs. completas. Sigue olvidando el destino en `cp`/`mv` y a veces no mira antes de `rm`. |
-| VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. Panel Source Control (U = untracked, M = modified, + = add, Commit, Sync). Ctrl + Shift + V (vista previa de Markdown). |
+| VS Code (atajos y extensiones) | 🟨 | Abrir archivos desde la terminal con `code`. Ctrl + S. Ctrl + Ñ (terminal integrada). Tab y flecha ↑ en la terminal. Panel Source Control (U = untracked, M = modified, + = add, Commit, Sync). Ctrl + Shift + V (vista previa de Markdown). Live Server. Esquina inferior izquierda = rama actual (clic para cambiar o crear). |
 | Diseño (color, tipografía, espaciado) | 🟨 | Armó una paleta oscura con buen contraste (todas pasan WCAG AA, texto principal 13.9:1). Sesión 5: propuesta de valor (frase de 10 segundos), públicos de la página y CTA. Falta: tipografía, espaciado, jerarquía visual en CSS. |
 | Frameworks y bibliotecas | ⬜ | |
 | Bases de datos | ⬜ | |
 | Backend | ⬜ | |
-| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. Sesión 6: *deploy*, *branch*, *root*, *live*, *up to date*. |
+| Inglés técnico | 🟨 | Lee mensajes de Git y GitHub y los traduce ("push an existing repository"). Distingue *warning* de *error*. Conoce *focus* y *outline*. Leyó *working tree clean* y *ahead of origin/main*. Sesión 6: *deploy*, *branch*, *root*, *live*, *up to date*. Sesión 7: *switch*, *merge*, *invalid reference*, *media query*, *publish*, *pull request*. |
 
 ## Proyectos del portafolio
 | # | Proyecto | Estado | Repo | Link publicado |
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
-| 1 | Portafolio personal | 🔄 En curso · 6 de 8 pasos | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
+| 1 | Portafolio personal | 🔄 En curso · 6 de 8 pasos (paso 6 a medias) | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
 | 2 | Cotizador de presupuestos | ⬜ | — | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
@@ -126,6 +127,17 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Explicó con sus palabras:** el link del footer sabe a dónde ir por la relación entre el `href="#servicios"` y el `id="servicios"` de la sección. Correcto. Precisión: el `#` significa "buscá este `id` dentro de esta misma página".
 - **Pendientes mínimos:** espacios en `Prototipo `, `comercio. `, dentro del `h1`, al inicio del `strong` y de algunos `<p>`. Menú "Sobre Mí" vs. footer "Sobre mí": elegir uno.
 
+### Sesión 7 · 2026-12-14 · Primera rama y header responsive (≈1 h 25 min, de 22:43 a 00:07)
+- **Repaso:** respondió las 3 cosas (¡mejoró!). `git push` arregla *ahead of*, esta vez lo dijo al derecho. Faltó decir que `main` es lo que se publica: un CSS a medias en `main` = página rota para el cliente. Investigó *git branch* solo: "una línea independiente de desarrollo".
+- **Buena pregunta propia:** "¿una rama para todo o varias?" → regla: **una rama = un objetivo que se puede publicar entero**. Hoy: una sola rama para todo el responsive.
+- **Nombre de la rama:** pasó por `css/index.html` → `fix/css-index` → `fix/css-responsive` → eligió **`fix/responsive`**. Aprendió: el nombre dice **qué problema** resuelve, no qué archivo toca; `fix/` y `feature/` son categorías; sin puntos.
+- **Leyó un error y lo arregló solo:** `fatal: invalid reference: fix/resposive` (faltaba una n).
+- **DevTools modo celular** (F12 + Ctrl + Shift + M con el foco en DevTools; si no, abre el menú de perfiles de Chrome). Diagnóstico: "los links se desbordan". Propuso hamburguesa (queda para JS) o uno abajo del otro.
+- **Media query:** primero puso `column` al `nav ul` y **se dio cuenta solo** de que afectaba al ul y no al header. Después reemplazó la regla en vez de sumarla (los links volvieron a desbordarse); con una pregunta lo encontró. Probó `flex-wrap` (no sirve en columna → se borra). Cambió `align-items` en la regla general en vez de la media query; lo corrigió y **revisó compu y celular** antes de decir "quedó".
+- **Explicó con sus palabras:** "el header contiene a sus hijos directos, el h1 y el nav; los elementos del nav son nietos del header". 👏
+- **Primer commit en una rama** desde Source Control, con `git status` antes y después del `+`. Primero puso un nombre de rama como mensaje (`fix/responsive/header-nav`) → lo cambió a **"Corrige el responsive del header y el nav"** (893eeb6). **Publish Branch**: creyó que hacía merge; en realidad sube la rama a GitHub. Verificó en GitHub: 2 branches.
+- **Para mejorar:** a veces sigue salteando una parte de lo que se pide (pasó 2 veces), y confunde "reemplazar" con "agregar" una regla.
+
 ### Sesión 6 · 2026-12-14 · Portafolio publicado en internet (≈1 h 30 min, de 20:58 a 22:30)
 - **Repaso:** explicó bien *ahead of origin/main*, pero no dijo qué comando lo arregla (`git push`). Probó `git log --oneline` en vez de contestar de memoria. 👏
 - **Desafío de la sesión 5 hecho:** espacios sobrantes y "Sobre mí". Investigó GitHub Pages solo: "hosting gratuito para sitios estáticos (HTML, CSS, JS)".
@@ -145,7 +157,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 3 | Nombres claros (`textarea` → `texto-idea`) | ✅ |
 | 4 | Formulario que envíe de verdad (hoy `action="#"` no manda nada) | ⬜ |
 | 5 | CSS sin repetir (regla `h1…h6` borrada por herencia) | ✅ |
-| 6 | Responsive: que se vea bien en el celular (media queries) | ⬜ |
+| 6 | Responsive: que se vea bien en el celular (media queries). En la rama `fix/responsive`: header y menú ✅; faltan formulario, footer, "Sobre mí" y merge | 🔄 |
 | 7 | Accesibilidad: foco visible en el menú para quien navega con teclado | ⬜ |
 | 8 | Repo `portafolio` en GitHub + README + publicado en GitHub Pages | ✅ |
 
@@ -161,6 +173,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - Ojo con tener **dos copias** del proyecto: en VS Code, pasar el mouse por la pestaña para ver la ruta del archivo que estás editando.
 - Mensajes de commit: verbo en presente y en tercera persona ("Reemplaza", "Agrega", "Crea"), no sustantivo ("Cambios") ni primera persona ("Creo"). Truco: completa la frase "Este commit…".
 - *ahead of origin/main* = tu compu está **adelante** y GitHub está **atrás** (le falta tu commit).
+- **Nombre de rama ≠ mensaje de commit.** Rama = etiqueta corta del trabajo entero (`fix/responsive`). Commit = frase que completa "Este commit…".
+- **Publish Branch ≠ merge.** Publicar sube la rama a GitHub; el merge la une a `main` (y recién ahí cambia la página).
+- CSS: si un cambio es **solo para el celular**, va **dentro** de la media query. Sumar una regla no es reemplazar la anterior.
 - Settings de la **cuenta** (`github.com/settings`) ≠ Settings del **repo** (`github.com/usuario/repo/settings`). Mirá la URL.
 
 ## Glosario de inglés técnico
@@ -211,6 +226,15 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | up to date | ap tu déit | al día (tu compu y GitHub tienen lo mismo) | *Your branch is up to date with 'origin/main'* |
 | pull | pul | tirar, traer: bajar de GitHub lo que no tenés | `git pull` |
 | untracked / modified (U / M) | antrákt / módifaid | sin seguimiento / modificado | letras al lado del archivo en VS Code |
+| switch | suich | cambiar, pasar a otra cosa | `git switch fix/responsive` |
+| merge | merch | unir, fusionar ramas | *Merge the branch into main* |
+| invalid reference | inválid réferens | referencia inválida: no existe algo con ese nombre | *fatal: invalid reference: fix/resposive* |
+| fix / feature | fiks / fíchur | arreglo / funcionalidad nueva (categorías de ramas) | `fix/responsive`, `feature/carrito` |
+| media query | mídia kuíri | consulta al dispositivo: reglas CSS con condición de tamaño | `@media (max-width: 768px)` |
+| wrap | rap | envolver, pasar a la línea siguiente | `flex-wrap: wrap` |
+| DevTools | dev tuls | herramientas de desarrollador del navegador | F12 |
+| publish branch | páblish branch | publicar la rama en GitHub | botón de Source Control |
+| pull request | pul ricuést | pedido para unir una rama a `main`, con revisión | *Compare & pull request* |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -227,7 +251,10 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | Pasar el mouse por la pestaña | Muestra la ruta completa del archivo abierto |
 | Windows + Espacio (Windows) | Cambia el idioma del teclado rápido |
 | Ctrl + Shift + V | Vista previa de un archivo Markdown (README.md) |
-| Panel Source Control (ícono de ramitas) | `+` = add · caja de mensaje + Commit = commit · Sync Changes = pull + push |
+| Panel Source Control (ícono de ramitas) | `+` = add · caja de mensaje + Commit = commit · Sync Changes = pull + push · **Publish Branch** = `git push -u origin rama` |
+| Esquina inferior izquierda | Muestra la rama actual; clic para cambiar o crear una rama |
+| F12 (en Chrome) | Abre DevTools (herramientas de desarrollador) |
+| Ctrl + Shift + M (con el foco en DevTools) | Modo celular: ver la página con el tamaño de un teléfono |
 
 ## Comandos de terminal y Git aprendidos
 | Comando | Qué hace |
@@ -262,6 +289,10 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `git log --oneline` | Historial de commits, uno por línea. `HEAD -> main` = dónde estás; `origin/main` = lo que tiene GitHub |
 | `New-Item README.md` | Crea un archivo vacío (*new item* = elemento nuevo) |
 | `git pull` | Trae de GitHub los commits que tu compu no tiene (lo contrario de `push`) |
+| `git branch` | Lista las ramas; el `*` marca en cuál estás |
+| `git branch nombre` | Crea una rama (pero **no** te mueve a ella) |
+| `git switch nombre` | Te mueve a esa rama |
+| `git push -u origin nombre-rama` | Sube una rama nueva a GitHub (= Publish Branch) |
 
 ## Desafíos propuestos
 | Fecha | Desafío | ¿Hecho? |
@@ -272,4 +303,5 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-14 (s4) | En `proyectos\portafolio`: corregí los errores de tipeo del portafolio (sigue pendiente el de la sesión 3) y subilos a GitHub con `status`, `add` por nombre, un `commit` que complete "Este commit…" y `push` (sin `-u origin main`: ya quedó agendado). | ⬜ |
 | 2026-12-14 (s5) | Desde casa: `git push` de los commits y verificá en GitHub. Extra: pasá el formulario a voseo y sacale el " ." al `h2`. | ✅ |
 | 2026-12-14 (s5, cierre) | Arreglá los espacios sobrantes y unificá "Sobre Mí"/"Sobre mí". Investigá qué es **GitHub Pages** (en inglés: *"GitHub Pages documentation"*) y traé una pregunta para la sesión 6. | ✅ |
-| 2026-12-14 (s6) | Mandale el link de tu portafolio a una persona de confianza y pedile que lo abra en su celular y te diga **una** cosa que no se entiende. Extra: buscá en inglés *"git branch"* y traé con tus palabras qué es una rama. | ⬜ |
+| 2026-12-14 (s6) | Mandale el link de tu portafolio a una persona de confianza y pedile que lo abra en su celular y te diga **una** cosa que no se entiende. Extra: buscá en inglés *"git branch"* y traé con tus palabras qué es una rama. | 🟨 Extra hecho (rama) |
+| 2026-12-15 (s7) | En la rama `fix/responsive`: pasá "Sobre Mí" a "Sobre mí" en el menú **y** en el footer, hacé commit con buen mensaje y Sync. Extra: buscá en inglés *"what is a pull request"* y traé con tus palabras para qué sirve. | ⬜ |
