@@ -7,7 +7,8 @@
 Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuelvan problemas reales, publicados en GitHub y en línea, para buscar trabajo en 3 a 5 meses (marzo–mayo 2027).
 
 ## Dónde estoy
-- **Proyecto actual:** 🏁 **Proyecto 1 · Mi portafolio personal TERMINADO** (8 de 8 pasos del mapa, sesión 10). Próximo: **Proyecto 2 · Cotizador de presupuestos para pymes** (JavaScript).
+- **Proyecto actual:** 🚧 **Proyecto 2 · Cotizador de presupuestos para un técnico de celulares** (arrancó en la sesión 11). Proyecto 1 (portafolio) terminado 🏁.
+- **Cotizador:** carpeta `C:\Users\guill\proyectos\cotizador` (con `css/` y `js/`), repo público https://github.com/guilleocampo/cotizador con README y primer commit `f7cc769` "Crea la estructura inicial del cotizador". Archivos `index.html`, `styles.css` y `app.js` todavía vacíos.
 - **Hecho:** Proyecto 0 terminado. Portafolio en `C:\Users\guill\proyectos\portafolio` y en GitHub: https://github.com/guilleocampo/portafolio. Propósito definido: **portafolio** (no blog) para clientes pyme y reclutadores.
 - **🌐 Publicado:** https://guilleocampo.github.io/portafolio/ (GitHub Pages, rama `main`, carpeta raíz). Cada `push` a `main` actualiza la página en 1 o 2 minutos.
 - **Todo subido a GitHub**, con README. Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
@@ -15,7 +16,7 @@ Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuel
 - **📱 Responsive terminado (sesión 8):** rama `fix/responsive` unida a `main` con el **pull request #1** (merge 4aedb06). La página online ya se ve bien en el celular (probado en su teléfono).
 - **✉️ Formulario real (sesión 9):** conectado a **Formspree** (`action` = su *endpoint*, `method="post"`). Rama `feature/formulario` unida a `main` con el **pull request #2** (merge cc00afb). Probado online desde el celular: los mensajes llegan a su mail. Plan gratis: 50 mensajes por mes.
 - **♿ Accesibilidad (sesión 10):** contorno visible con `:focus-visible` + `outline` + `outline-offset` en links, campos y botón. Rama `fix/accesibilidad` unida a `main` con el **pull request #3** (merge 7ee7595). Rama borrada en GitHub y en la compu, `fetch --prune` hecho. Pendiente: confirmar con Tab en la página **publicada**.
-- **Próximo paso:** Sesión 11 → repaso de cómo leer `git log` (*ahead* = push, *behind* = pull) y arranque del **Proyecto 2 · Cotizador de presupuestos**: entender el problema real (¿quién arma presupuestos a mano en Formosa?) y armar la estructura de carpetas. El portafolio queda como está: cada proyecto nuevo se le suma.
+- **Próximo paso:** Sesión 12 → maquetar en `index.html` el formulario del presupuesto (datos del cliente, del equipo, repuestos y mano de obra) y enlazar `css/styles.css` y `js/app.js`. Desde el trabajo se puede hacer todo menos `push`: commits en el trabajo, `push` en casa.
 - **Mejora futura (cuando sepa JS):** que al enviar el formulario la persona **no se vaya** a la página de Formspree (enviar con JavaScript y mostrar un mensaje de gracias en la misma página).
 - **Borrador de contenido:** `portafolio/contenido-borrador.md` (archivos del proyecto).
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
@@ -42,7 +43,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
 | 1 | Portafolio personal | ✅ Terminado (sesión 10, 8 de 8) | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
-| 2 | Cotizador de presupuestos | ⬜ | — | — |
+| 2 | Cotizador de presupuestos (técnico de celulares) | 🚧 Versión 1 en construcción (sesión 11) | [cotizador](https://github.com/guilleocampo/cotizador) | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
 | 5 | Sistema de turnos | ⬜ | — | — |
@@ -184,6 +185,15 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Leer `git log`:** commits = fotos (la de arriba es la más nueva); lo que está entre paréntesis = post-its. `HEAD ->` = "usted está aquí", `main` = tu rama local, `origin/main` = dónde estaba `main` en GitHub la última vez que hablaste con él, `origin/HEAD` = la rama principal de GitHub. En el ejercicio copió mal el log y dijo *pull* cuando era *push* → **repasar en la sesión 11**.
 - **Para mejorar:** sigue salteando partes de las preguntas y leyendo rápido (copió el log de ejemplo distinto). Truco: contar las preguntas antes de responder y copiar/pegar en vez de reescribir.
 
+### Sesión 11 · 2026-12-16 · Arranque del Proyecto 2: el cotizador (≈55 min, de 0:50 a 1:45, desde casa)
+- **Repaso `git log`:** caso A (`main` arriba) = push ✅. Caso B: primero dijo "están sincronizados", pero su explicación era correcta (el merge del PR quedó solo en GitHub). Releyendo el dibujo: `origin/main` arriba = *behind* = `git pull` ✅. Regla: post-it más arriba = el que va adelante; misma línea = sincronizados.
+- **El problema real:** eligió a un **técnico de celulares** de Formosa que presupuesta en papel o por WhatsApp. Dolores: (1) errores de cálculo y pérdida de plata, (2) conflictos con clientes por no tener historial. Aprendió la diferencia entre **característica** del negocio y **dolor** (lo que sale mal).
+- **Datos de un presupuesto:** quién lo emite (nombre, dirección), cliente (nombre, DNI o razón social, teléfono), equipo (marca, modelo, falla), repuestos (cantidad y precio), mano de obra, total, tiempo estimado, garantía, política de abandono a los 30 días, **fecha de emisión y validez** (se las marcó el profe: la inflación). El **precio de compra** es un dato interno: no va en el papel del cliente.
+- **MVP (*Minimum Viable Product*):** sus 3 ideas se ordenan en versiones. V1: datos + total automático + imprimir. V2: historial con localStorage. V3: estados (pendiente, aprobado, en reparación, entregado). Aprobado por él.
+- **Estructura desde PowerShell:** `cotizador/` con `index.html`, `README.md`, `css/styles.css`, `js/app.js`. Escribió `README.md` sin `New-Item`, **lo detectó con `ls`** y lo corrigió. Explicación propia ✅: separar carpetas para entender qué hace cada archivo; sin `New-Item` falta el verbo (la acción).
+- **Repo:** README escrito por el profe a pedido suyo. `git init` → `status` → `add .` → commit → `--amend` para mejorar el mensaje (antes del push ✅) → `remote add origin` → `push -u`. Leyó solo dos errores: `gid` no se reconoce (tipeo) y *did you mean `--amend` (with two dashes)?*
+- **Para mejorar:** releer el dibujo antes de responder (en el caso B respondió rápido y se contradijo). `git branch -M main` no hacía falta (ya estaba en `main`): está bien copiar las instrucciones de GitHub, pero saber qué hace cada línea.
+
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
@@ -225,6 +235,9 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Leer `git log`:** `main` más arriba que `origin/main` → **push** (*ahead*). `origin/main` más arriba → **pull** (*behind*). En la misma línea → sincronizados.
 - `git fetch --prune` **no borra nada en GitHub**: solo limpia en tu compu las copias de ramas que ya se borraron allá. El que borra en GitHub es el botón *Delete branch*.
 - Mensaje de commit: **verbo + qué agregaste + cuándo pasa**, menos de 50 letras. Evitar "Arregla problemas" (no dice qué cambió).
+- **Característica ≠ dolor.** "Usa muchos repuestos" describe el negocio; "se equivoca al sumar y pierde plata" es el problema que resolvés.
+- Un archivo solo (`README.md`) no es una orden: la terminal necesita el **verbo** (`New-Item README.md`).
+- Opciones largas de Git llevan **dos guiones** (`--amend`); las cortas, uno (`-m`, `-u`).
 
 ## Glosario de inglés técnico
 | Término | Pronunciación aprox. | Significado | Ejemplo |
@@ -300,6 +313,11 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | HEAD | jed | "la punta": dónde estás parado ahora | *HEAD is now at 7ee7595* |
 | only one reference expected | ÓN-li uán RÉ-fe-rens eks-PÉK-ted | se esperaba una sola referencia (le pasaste de más) | *fatal: only one reference expected* |
 | able to merge | ÉI-bol tu merch | se puede unir (sin conflictos) | *Able to merge. These branches can be automatically merged* |
+| quote | kuóut | presupuesto, cotización | *The client asked for a quote* |
+| feature | FÍ-cher | función o característica de un programa | *Version 2 adds the history feature* |
+| MVP (*Minimum Viable Product*) | em-vi-PI | producto mínimo viable: la versión más chica que ya sirve | *Let's build the MVP first* |
+| root-commit | rut kó-mit | el primer commit del repo (la raíz) | *[main (root-commit) e74506d]* |
+| did you mean | did iú min | ¿quisiste decir…? (te sugiere la corrección) | *did you mean `--amend` (with two dashes)?* |
 
 ## Atajos de VS Code aprendidos
 | Atajo | Qué hace |
@@ -371,6 +389,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | `git switch -c nombre` | Crea la rama **y** te mueve a ella en un solo paso (*c* = *create*) |
 | `git log --oneline -3` | Últimos 3 commits: sirve para ver si `main`, `origin/main` y `HEAD` están en la misma línea (sincronizados) |
 | `git branch -h` | Ayuda: muestra todas las opciones de `git branch` (*h* = *help*) |
+| `git branch -M main` | Renombra la rama actual a `main` (GitHub lo sugiere; si ya estás en `main`, no cambia nada) |
 
 ## Desafíos propuestos
 | Fecha | Desafío | ¿Hecho? |
@@ -386,3 +405,4 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-15 (s8) | Limpieza: si `fix/responsive` sigue en GitHub, borrala (pestaña *Branches*); después `git fetch --prune` y `git log --oneline -10` para ver que desapareció `origin/fix/responsive`. Extra: buscá en inglés *"Formspree"* y traé con tus palabras qué hace y cuánto cuesta. | ✅ (faltó el costo) |
 | 2026-12-15 (s9) | Mandale el link de tu portafolio a alguien de confianza y pedile que te escriba **por el formulario** desde su celular. ¿Te llegó? Extra: navegá tu portafolio **solo con la tecla Tab** (sin mouse) y anotá dónde no se ve en qué parte estás parado. Es la entrada a la sesión 10. | 🟨 Extra hecho (Tab) |
 | 2026-12-15 (s10) | En Chrome, abrí tu portafolio publicado → F12 → pestaña **Lighthouse** → marcá solo *Accessibility* → *Analyze page load*. Traé el **puntaje** y **un** problema que te marque (en inglés, tal cual). Extra: agregá al README una línea que diga que el sitio se puede navegar con teclado. | ⬜ |
+| 2026-12-16 (s11) | Mostrale el README de `cotizador` a alguien que arregle celulares (o pensá en uno que conozcas) y preguntale: **¿qué dato le falta a un presupuesto tuyo?** Traé la respuesta. Extra: en `index.html` escribí solo el esqueleto (`<!DOCTYPE html>`, `head` con `title`, `body` vacío), commit y verificá con `git log --oneline` si estás *ahead*. | ⬜ |
