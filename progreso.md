@@ -8,7 +8,7 @@ Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuel
 
 ## Dónde estoy
 - **Proyecto actual:** 🚧 **Proyecto 2 · Cotizador de presupuestos para un técnico de celulares** (arrancó en la sesión 11). Proyecto 1 (portafolio) terminado 🏁.
-- **Cotizador:** carpeta `C:\Users\guill\proyectos\cotizador` (con `css/` y `js/`), repo público https://github.com/guilleocampo/cotizador con README y primer commit `f7cc769` "Crea la estructura inicial del cotizador". Archivos `index.html`, `styles.css` y `app.js` todavía vacíos.
+- **Cotizador:** carpeta `C:\Users\guill\proyectos\cotizador` (con `css/` y `js/`), repo público https://github.com/guilleocampo/cotizador con README y primer commit `f7cc769` "Crea la estructura inicial del cotizador". **Sesión 12:** `index.html` tiene el formulario completo de la v1 (5 bloques: Taller, Cliente, Equipo, Trabajo, Condiciones), validado sin errores, enlazado a `css/styles.css` y `js/app.js` (todavía vacíos). Unido a `main` con el **pull request #1 del cotizador** (merge `7c9fda8`), hecho desde casa a la noche.
 - **Hecho:** Proyecto 0 terminado. Portafolio en `C:\Users\guill\proyectos\portafolio` y en GitHub: https://github.com/guilleocampo/portafolio. Propósito definido: **portafolio** (no blog) para clientes pyme y reclutadores.
 - **🌐 Publicado:** https://guilleocampo.github.io/portafolio/ (GitHub Pages, rama `main`, carpeta raíz). Cada `push` a `main` actualiza la página en 1 o 2 minutos.
 - **Todo subido a GitHub**, con README. Ojo: desde la red del trabajo no se puede hacer `push` (firewall); hacerlo desde casa.
@@ -16,7 +16,7 @@ Ser desarrollador full-stack y tener un portafolio de 3 a 5 proyectos que resuel
 - **📱 Responsive terminado (sesión 8):** rama `fix/responsive` unida a `main` con el **pull request #1** (merge 4aedb06). La página online ya se ve bien en el celular (probado en su teléfono).
 - **✉️ Formulario real (sesión 9):** conectado a **Formspree** (`action` = su *endpoint*, `method="post"`). Rama `feature/formulario` unida a `main` con el **pull request #2** (merge cc00afb). Probado online desde el celular: los mensajes llegan a su mail. Plan gratis: 50 mensajes por mes.
 - **♿ Accesibilidad (sesión 10):** contorno visible con `:focus-visible` + `outline` + `outline-offset` en links, campos y botón. Rama `fix/accesibilidad` unida a `main` con el **pull request #3** (merge 7ee7595). Rama borrada en GitHub y en la compu, `fetch --prune` hecho. Pendiente: confirmar con Tab en la página **publicada**.
-- **Próximo paso:** Sesión 12 → maquetar en `index.html` el formulario del presupuesto (datos del cliente, del equipo, repuestos y mano de obra) y enlazar `css/styles.css` y `js/app.js`. Desde el trabajo se puede hacer todo menos `push`: commits en el trabajo, `push` en casa.
+- **Próximo paso:** Sesión 13 → **primer JavaScript del cotizador**: leer los precios del formulario y calcular el total. Desde el trabajo se puede hacer todo menos `push`.
 - **Mejora futura (cuando sepa JS):** que al enviar el formulario la persona **no se vaya** a la página de Formspree (enviar con JavaScript y mostrar un mensaje de gracias en la misma página).
 - **Borrador de contenido:** `portafolio/contenido-borrador.md` (archivos del proyecto).
 - **Importante:** desde ahora se trabaja en `proyectos\portafolio`. La carpeta vieja `OneDrive\Escritorio\Blog guille` queda como respaldo: no editar ahí.
@@ -26,7 +26,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 
 | Área | Nivel | Notas |
 |---|---|---|
-| HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Sesión 9: entiende `action` (a **dónde** va la carta), `method` (GET = datos a la vista en la dirección; POST = adentro del sobre) y `name` (la etiqueta de cada dato que llega). Leyó una dirección GET (`?`, `&`, `%40` = @, `+` = espacio). |
+| HTML | 🟨 | Estructura semántica sólida en su portafolio (header, nav, main, section, footer, anclas con id). Entiende `id` (DNI del elemento) vs `for` (apunta al id) vs `name` (etiqueta del dato al enviar). Aprendió que `strong` marca **importancia** (no es solo negrita) y que la jerarquía de títulos pone arriba lo que más importa. Sesión 9: entiende `action` (a **dónde** va la carta), `method` (GET = datos a la vista en la dirección; POST = adentro del sobre) y `name` (la etiqueta de cada dato que llega). Leyó una dirección GET (`?`, `&`, `%40` = @, `+` = espacio). Sesión 12: rutas relativas `./` vs. absolutas `/`; `<link>` en el `head` y `<script>` al final del `body`; `fieldset` + `legend`; `required`, `type="tel"`, `type="text"` + `inputmode="numeric"` para DNI (lo investigó solo), `type="number"` con `min` y `step="0.01"`, `textarea`, `select` + `option` (`value` para el código, texto para el usuario). Usa validator.w3.org. |
 | CSS | 🟨 | Flexbox, `gap`, box model, variables en `:root`, `max-width` + `margin: 0 auto`, `transition`. Entendió la herencia (baja a todos los descendientes; color y fuente sí, padding/margin/background no). Sesión 7: primera **media query** (`@media (max-width: 768px)`, al final del archivo); entiende que `flex-direction` solo acomoda a los **hijos directos** (header → h1 y nav; nav ul → los li, "nietos"), y que un cambio solo para celular va **dentro** de la media query. Usa DevTools en modo celular. Sesión 8: distingue elementos **inline** y **block**; formulario con `display: flex` + `column` + `gap` + `max-width` en la **regla general** (no en la media query, porque el problema también estaba en la compu); selectores agrupados con coma sin repetir código; `margin-top` en el footer; lee el diagrama de cajas de DevTools y busca desbordes con `* { outline }`. Sesión 10: `:focus-visible` (solo con teclado, no con clic) vs. `:focus` y `:hover`; **`outline` no ocupa lugar y `border` sí** (lo comprobó viendo cómo se movía el menú); `outline-offset` para separar el contorno. Falta: grid, tipografía. |
 | JavaScript | 🟨 | Su punto más fuerte: let/const, reasignación, concatenación y orden de operaciones bien explicados. |
 | Git y GitHub | 🟨 | Dos repos hechos (aprendizaje y portafolio). Hace solo el ciclo status → add → commit. Usa `--amend` y `git log --oneline`. Entiende que `add` y `commit` funcionan sin internet y solo `push` necesita conexión. Sesión 6: publicó con GitHub Pages, hizo su primer commit + Sync desde el panel Source Control de VS Code y entiende que Sync = pull + push. Sesión 7: **primera rama** (`git branch`, `git switch`), primer commit en rama con buen mensaje, y **Publish Branch** (= `git push -u origin rama`). Lee `git log --oneline` y ve que `main` no cambia. Sesión 8: commits chicos y separados por tema (CSS por un lado, texto por otro), **primer pull request** (#1), revisión en *Files changed*, merge, Delete branch, `git switch main` + `git pull`. Sesión 9: `git fetch --prune`, `git branch -a`, `git commit --amend` antes de subir, **segundo pull request** (#2) hecho solo. Sesión 10: **tercer pull request** (#3) con descripción profesional (qué, para quién, cómo lo probé), orden correcto de limpieza (Delete branch → `switch main` → `pull` → `branch -d` → `fetch --prune`). Empezó a leer las etiquetas de `git log` (`HEAD ->`, `main`, `origin/main`, `origin/HEAD`). Falta: resolver un conflicto; afirmar *ahead* = push y *behind* = pull leyendo el log. |
@@ -43,7 +43,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 |---|---|---|---|---|
 | 0 | Entorno y repositorio de aprendizaje | ✅ Terminado | [aprendizaje](https://github.com/guilleocampo/aprendizaje) | — |
 | 1 | Portafolio personal | ✅ Terminado (sesión 10, 8 de 8) | [portafolio](https://github.com/guilleocampo/portafolio) | [guilleocampo.github.io/portafolio](https://guilleocampo.github.io/portafolio/) |
-| 2 | Cotizador de presupuestos (técnico de celulares) | 🚧 Versión 1 en construcción (sesión 11) | [cotizador](https://github.com/guilleocampo/cotizador) | — |
+| 2 | Cotizador de presupuestos (técnico de celulares) | 🚧 Versión 1: formulario hecho y unido a `main` (PR #1, sesión 12), falta el cálculo con JS | [cotizador](https://github.com/guilleocampo/cotizador) | — |
 | 3 | Conversor con cotizaciones del dólar | ⬜ | — | — |
 | 4 | Catálogo para un comercio local | ⬜ | — | — |
 | 5 | Sistema de turnos | ⬜ | — | — |
@@ -194,6 +194,18 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Repo:** README escrito por el profe a pedido suyo. `git init` → `status` → `add .` → commit → `--amend` para mejorar el mensaje (antes del push ✅) → `remote add origin` → `push -u`. Leyó solo dos errores: `gid` no se reconoce (tipeo) y *did you mean `--amend` (with two dashes)?*
 - **Para mejorar:** releer el dibujo antes de responder (en el caso B respondió rápido y se contradijo). `git branch -M main` no hacía falta (ya estaba en `main`): está bien copiar las instrucciones de GitHub, pero saber qué hace cada línea.
 
+### Sesión 12 · 2026-12-16 · El formulario del presupuesto (de 9:13 a 17:30, con cortes, desde el trabajo)
+- **Repaso:** leyó bien el log (`HEAD -> main` arriba de `origin/main` = falta `push`) ✅. `--amend`: no solo cambia el mensaje, **reemplaza** el último commit; si ya estaba en GitHub, el `push` lo rechaza porque los historiales no coinciden.
+- **Esqueleto y enlaces:** `link` en el `head`, `script` al final del `body` (el JS tiene que encontrar el formulario ya cargado). Error de ruta: puso `/css/styles.css` (raíz) y lo corrigió a `./css/styles.css` (carpeta del `index.html`). En GitHub Pages, `/` apuntaría a `guilleocampo.github.io/` y no a `/cotizador/`.
+- **Formulario con `fieldset` + `legend`** (5 bloques). Corrigió con pistas: `requerid` mal escrito (el navegador ignora en silencio lo que no conoce), `for`/`id` distintos, `textarea` sin `name`, teléfono como `number` → `tel`. **Investigó solo** `inputmode="numeric"` para el DNI. 
+- **Validador W3C:** primero pegó el código en la pestaña de URL (leyó el error *URL scheme not supported*); después usó *Direct Input* y corrigió `required` duplicado y `required` en un `label`.
+- **Trabajo y Condiciones:** `min="1"` en cantidad, `min="0"` + `step="0.01"` en precios (step = de a cuánto sube el número, por defecto 1). Usó `select` por su cuenta para la forma de pago y después para la garantía (su idea: la garantía son opciones fijas). Nombres completos (`cantidad-repuesto`, no `cant-repuesto`).
+- **Git:** creó la rama primero en `aprendizaje` por no mirar el prompt; la borró y la creó en `cotizador` ✅. Commits `f63977f` "Crea el formulario" y `7b2ab9f` "Agrega campos de Trabajo y Condiciones al formulario" en `feature/formulario`, sin push. Usó `git add` + `--amend` para corregir `nombre-repuesto` dentro del último commit (el código cambió de `fb3cba4` a `7b2ab9f`: es una foto nueva).
+- **Explicación propia ✅:** cantidad sin `required` porque si el cliente trae el repuesto solo se cobra mano de obra; el `value` de una `option` es para el JavaScript y el texto es lo que ve el usuario.
+- **Desde casa (18:40 a 18:55):** `git push -u origin feature/formulario` (entendió que `remote add` es una vez por repo y `-u origin rama` una vez por rama), **PR #1 del cotizador** con descripción (qué campos, validado con W3C, probado en Live Server), merge `7c9fda8`, rama borrada en GitHub y `fetch --prune`. `main` y `origin/main` en la misma línea ✅. Pendiente: el log todavía mostraba la rama local `feature/formulario` (falta `git branch -d`). El título del PR quedó "Feature/formulario" (el nombre de la rama): para el próximo, un título que diga qué hace.
+- **Pendiente:** No explicó con sus palabras los 3 errores del validador. Mensaje "Crea el formulario" muy genérico (ya no se puede `--amend` porque no es el último commit; queda así).
+- **Para mejorar:** mirar el prompt de la terminal antes de cada comando de Git; responder todas las preguntas (se salteó dos explicaciones).
+
 ## Mapa del Proyecto 1 · Portafolio
 | # | Paso | Estado |
 |---|---|---|
@@ -238,6 +250,11 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 - **Característica ≠ dolor.** "Usa muchos repuestos" describe el negocio; "se equivoca al sumar y pierde plata" es el problema que resolvés.
 - Un archivo solo (`README.md`) no es una orden: la terminal necesita el **verbo** (`New-Item README.md`).
 - Opciones largas de Git llevan **dos guiones** (`--amend`); las cortas, uno (`-m`, `-u`).
+- **Mirar el prompt antes de cada comando de Git** (`PS C:\...\cotizador>`): en la sesión 12 creó la rama en el repo equivocado.
+- Rutas en HTML: `./` = desde la carpeta del archivo; `/` = desde la raíz del sitio (en GitHub Pages rompe todo).
+- Un atributo mal escrito (`requerid`) **no da error**: el navegador lo ignora. Por eso validar en validator.w3.org.
+- `type="number"` solo para **cantidades** (se suman). Teléfono y DNI no son cantidades.
+- Repetir un atributo o ponerlo donde no va (`required` en un `label`) es error.
 
 ## Glosario de inglés técnico
 | Término | Pronunciación aprox. | Significado | Ejemplo |
@@ -317,6 +334,17 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | feature | FÍ-cher | función o característica de un programa | *Version 2 adds the history feature* |
 | MVP (*Minimum Viable Product*) | em-vi-PI | producto mínimo viable: la versión más chica que ya sirve | *Let's build the MVP first* |
 | root-commit | rut kó-mit | el primer commit del repo (la raíz) | *[main (root-commit) e74506d]* |
+| path | paz | ruta (relativa o absoluta) | `href="./css/styles.css"` es un *relative path* |
+| fieldset / legend | FÍLD-set / LÉ-yend | conjunto de campos / su título | `<legend>Cliente</legend>` |
+| required | ri-CUÁIRD | obligatorio | `<input required>` |
+| attribute | Á-tri-biut | atributo | *Duplicate attribute required* |
+| duplicate | DIÚ-pli-keit | duplicado, repetido | *Duplicate attribute required* |
+| not allowed | not a-LÁUD | no permitido | *Attribute required not allowed on element label* |
+| scheme | squím | esquema (el comienzo de una URL, `https`) | *this type of URL scheme is not supported* |
+| upload | ÁP-loud | subir un archivo | *Validate by File Upload* |
+| step / min | step / min | de a cuánto sube / valor mínimo | `step="0.01" min="0"` |
+| dropdown / select / option | DRÓP-daun / si-LÉCT / ÓP-shon | lista desplegable / seleccionar / opción | `<select>` con varias `<option>` |
+| naming | NÉI-ming | cómo nombrás las cosas en el código | *Good naming makes code easy to read* |
 | did you mean | did iú min | ¿quisiste decir…? (te sugiere la corrección) | *did you mean `--amend` (with two dashes)?* |
 
 ## Atajos de VS Code aprendidos
@@ -329,6 +357,7 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | Tab (en la terminal) | Autocompleta nombres de carpetas y archivos, y pone comillas si hay espacios |
 | Flecha ↑ (en la terminal) | Recupera el comando anterior para editarlo |
 | Ctrl + G | Ir a una línea (escribís el número y Enter) |
+| `!` + Tab (en un `.html` vacío) | Emmet arma el esqueleto HTML solo. Cambiar `lang="en"` por `lang="es"` (atajo de la sesión 12) |
 | Ctrl + F | Buscar un texto en el archivo |
 | Shift + Alt + F | Formatear documento (acomoda la sangría sola) |
 | Pasar el mouse por la pestaña | Muestra la ruta completa del archivo abierto |
@@ -406,3 +435,4 @@ Escala: ⬜ sin empezar · 🟨 básico · 🟧 intermedio · 🟩 sólido
 | 2026-12-15 (s9) | Mandale el link de tu portafolio a alguien de confianza y pedile que te escriba **por el formulario** desde su celular. ¿Te llegó? Extra: navegá tu portafolio **solo con la tecla Tab** (sin mouse) y anotá dónde no se ve en qué parte estás parado. Es la entrada a la sesión 10. | 🟨 Extra hecho (Tab) |
 | 2026-12-15 (s10) | En Chrome, abrí tu portafolio publicado → F12 → pestaña **Lighthouse** → marcá solo *Accessibility* → *Analyze page load*. Traé el **puntaje** y **un** problema que te marque (en inglés, tal cual). Extra: agregá al README una línea que diga que el sitio se puede navegar con teclado. | ⬜ |
 | 2026-12-16 (s11) | Mostrale el README de `cotizador` a alguien que arregle celulares (o pensá en uno que conozcas) y preguntale: **¿qué dato le falta a un presupuesto tuyo?** Traé la respuesta. Extra: en `index.html` escribí solo el esqueleto (`<!DOCTYPE html>`, `head` con `title`, `body` vacío), commit y verificá con `git log --oneline` si estás *ahead*. | ⬜ |
+| 2026-12-16 (s12) | ✅ Push, PR y merge hechos en la misma noche. Extra pendiente: buscá en inglés *"MDN document.querySelector"* y traé con tus palabras qué hace: es lo primero que vamos a usar en JS. | ⬜ |
